@@ -1,0 +1,29 @@
+DATASET INSPECTION SUMMARY
+================================================================================
+
+Total files scanned: 460
+  Fruit sample CSVs: 442
+  White reference CSVs: 9
+  Dark reference CSVs: 9
+  Unknown files: 0
+
+Fruit types:
+  Guava: 326 subsample CSVs, 160 unique fruit IDs
+  Mango: 116 subsample CSVs, 53 unique fruit IDs
+
+Readings per fruit file (value counts):
+  30 rows: 441 files
+  10 rows: 1 files
+
+Anomalies / Observations (4):
+  - Indian__fruit_0160__subsample_01.csv: Non-positive spectral values: 13
+  - Indian__fruit_0160__subsample_02.csv: Non-positive spectral values: 14
+  - Neelam__fruit_0044__subsample_02.csv: Row count 10 != 30
+  - white_2026-08-01_device_1_channel_1.csv: CSV variant='Dark' on white_* file (sub_sample_notes confirms White ref)
+
+Assumptions & Clarifications:
+  - Channel letters A..L map non-alphabetically to 410..940 nm as configured.
+  - Timestamp column 'received_at' is ISO-8601 (+05:30) and represents acquisition/upload time.
+  - Fruit IDs overlap numerically between Guava and Mango (e.g. fruit_0003); fruit_group_id prefixes fruit_type.
+  - Indian__fruit_0160 (2 subsamples) predates all white references (2026-07-30 < 2026-08-01).
+  - white_2026-08-01_device_1_channel_1.csv has variant='Dark' in CSV but sub_sample_notes='White ref' and filename 'white_*'.

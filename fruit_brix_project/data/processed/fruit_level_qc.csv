@@ -1,0 +1,214 @@
+fruit_group_id,fruit_type,fruit_id,variety_harmonised,n_subsamples,subsample_ids,brix_consistent_across_subsamples,brix_min,brix_max,brix_span,variety_consistent,fruit_type_consistent,device_channel_consistent,white_ref_status_consistent,acquisition_span_hours,max_raw_spectral_cv,qc_flags
+Guava_fruit_0001,Guava,fruit_0001,Thai guava,3,subsample_01;subsample_02;subsample_03,False,8.4,9.3,0.9,True,True,True,True,0.035,0.010194,brix_conflict
+Guava_fruit_0002,Guava,fruit_0002,Thai guava,3,subsample_01;subsample_02;subsample_03,False,6.9,7.6,0.7,True,True,True,True,0.03,0.042419,brix_conflict
+Guava_fruit_0003,Guava,fruit_0003,Red guava,2,subsample_01;subsample_02,False,8.3,8.4,0.1,True,True,True,True,19.7619,1.154264,brix_conflict
+Guava_fruit_0004,Guava,fruit_0004,Red guava,2,subsample_01;subsample_02,True,8.0,8.0,0.0,True,True,True,True,0.0233,0.156445,ok
+Guava_fruit_0005,Guava,fruit_0005,Red guava,2,subsample_01;subsample_02,False,9.3,9.9,0.6,True,True,True,True,19.6208,1.231254,brix_conflict
+Guava_fruit_0006,Guava,fruit_0006,White guava,3,subsample_01;subsample_02;subsample_03,False,10.1,11.4,1.3,True,True,True,True,19.6944,0.903122,brix_conflict
+Guava_fruit_0007,Guava,fruit_0007,White guava,2,subsample_01;subsample_02,False,10.9,11.4,0.5,True,True,True,True,0.0211,0.233355,brix_conflict
+Guava_fruit_0008,Guava,fruit_0008,White guava,2,subsample_01;subsample_02,False,10.3,10.5,0.2,True,True,True,True,0.0156,0.300134,brix_conflict
+Guava_fruit_0009,Guava,fruit_0009,Red guava,2,subsample_01;subsample_02,False,11.5,12.0,0.5,True,True,True,True,0.0325,0.236161,brix_conflict
+Guava_fruit_0010,Guava,fruit_0010,Red guava,2,subsample_01;subsample_02,False,9.5,9.8,0.3,True,True,True,True,0.0203,0.485347,brix_conflict
+Guava_fruit_0011,Guava,fruit_0011,Red guava,2,subsample_01;subsample_02,False,9.5,10.2,0.7,True,True,True,True,0.02,0.520051,brix_conflict
+Guava_fruit_0012,Guava,fruit_0012,Red guava,3,subsample_01;subsample_02;subsample_03,False,7.1,7.6,0.5,True,True,True,True,0.045,0.561697,brix_conflict
+Guava_fruit_0013,Guava,fruit_0013,Red guava,2,subsample_01;subsample_02,False,8.4,8.5,0.1,True,True,True,True,0.0225,0.119653,brix_conflict
+Guava_fruit_0014,Guava,fruit_0014,White guava,2,subsample_01;subsample_02,False,12.8,13.2,0.4,True,True,True,True,0.0181,0.552928,brix_conflict
+Guava_fruit_0015,Guava,fruit_0015,White guava,2,subsample_01;subsample_02,False,11.9,12.2,0.3,True,True,True,True,0.0419,0.247687,brix_conflict
+Guava_fruit_0016,Guava,fruit_0016,White guava,2,subsample_01;subsample_02,False,11.5,12.7,1.2,True,True,True,True,0.0325,0.370037,brix_conflict
+Guava_fruit_0017,Guava,fruit_0017,White guava,2,subsample_01;subsample_02,False,12.7,13.0,0.3,True,True,True,True,0.0208,0.300012,brix_conflict
+Guava_fruit_0018,Guava,fruit_0018,White guava,2,subsample_01;subsample_02,False,12.8,13.1,0.3,True,True,True,True,0.0183,0.339079,brix_conflict
+Guava_fruit_0019,Guava,fruit_0019,White guava,2,subsample_01;subsample_02,False,11.9,12.6,0.7,True,True,True,True,0.0242,0.488115,brix_conflict
+Guava_fruit_0020,Guava,fruit_0020,White guava,2,subsample_01;subsample_02,False,11.4,11.7,0.3,True,True,True,True,0.0236,0.469414,brix_conflict
+Guava_fruit_0021,Guava,fruit_0021,White guava,2,subsample_01;subsample_02,False,13.1,13.4,0.3,True,True,True,True,0.0267,0.330192,brix_conflict
+Guava_fruit_0022,Guava,fruit_0022,White guava,2,subsample_01;subsample_02,False,11.4,11.7,0.3,True,True,True,True,0.0319,0.709641,brix_conflict
+Guava_fruit_0023,Guava,fruit_0023,White guava,2,subsample_01;subsample_02,True,10.3,10.3,0.0,True,True,True,True,0.0217,0.286388,ok
+Guava_fruit_0024,Guava,fruit_0024,White guava,2,subsample_01;subsample_02,False,12.0,12.3,0.3,True,True,True,True,0.0317,0.312588,brix_conflict
+Guava_fruit_0025,Guava,fruit_0025,White guava,2,subsample_01;subsample_02,False,13.6,14.4,0.8,True,True,True,True,0.0189,0.547961,brix_conflict
+Guava_fruit_0026,Guava,fruit_0026,White guava,2,subsample_01;subsample_02,False,11.5,12.6,1.1,True,True,True,True,0.0194,0.276352,brix_conflict
+Guava_fruit_0027,Guava,fruit_0027,Red guava,2,subsample_01;subsample_02,False,8.1,9.0,0.9,True,True,True,True,0.02,0.322521,brix_conflict
+Guava_fruit_0028,Guava,fruit_0028,Red guava,2,subsample_01;subsample_02,False,8.8,9.0,0.2,True,True,True,True,0.0219,0.48916,brix_conflict
+Guava_fruit_0029,Guava,fruit_0029,Red guava,2,subsample_01;subsample_02,False,11.0,11.2,0.2,True,True,True,True,0.0192,0.492494,brix_conflict
+Guava_fruit_0030,Guava,fruit_0030,Red guava,2,subsample_01;subsample_02,False,8.4,9.2,0.8,True,True,True,True,0.0228,0.370453,brix_conflict
+Guava_fruit_0031,Guava,fruit_0031,Red guava,2,subsample_01;subsample_02,False,9.6,10.3,0.7,True,True,True,True,0.0183,0.960648,brix_conflict
+Guava_fruit_0032,Guava,fruit_0032,Red guava,2,subsample_01;subsample_02,False,10.4,10.8,0.4,True,True,True,True,0.0222,0.401791,brix_conflict
+Guava_fruit_0033,Guava,fruit_0033,Red guava,2,subsample_01;subsample_02,False,9.4,11.1,1.7,True,True,True,True,0.0192,0.022392,brix_conflict
+Guava_fruit_0034,Guava,fruit_0034,Red guava,2,subsample_01;subsample_02,False,8.1,8.5,0.4,True,True,True,True,0.0183,0.25528,brix_conflict
+Guava_fruit_0035,Guava,fruit_0035,White guava,2,subsample_01;subsample_02,False,5.5,6.0,0.5,True,True,True,True,0.0244,0.574015,brix_conflict
+Guava_fruit_0036,Guava,fruit_0036,White guava,2,subsample_01;subsample_02,False,9.2,11.0,1.8,True,True,True,True,0.0183,0.345669,brix_conflict
+Guava_fruit_0037,Guava,fruit_0037,Red guava,2,subsample_01;subsample_02,False,11.3,11.5,0.2,True,True,True,True,0.0222,0.286507,brix_conflict
+Guava_fruit_0038,Guava,fruit_0038,White guava,2,subsample_01;subsample_02,False,13.4,13.8,0.4,True,True,True,True,0.0225,0.270343,brix_conflict
+Guava_fruit_0039,Guava,fruit_0039,White guava,2,subsample_01;subsample_02,False,12.7,14.3,1.6,True,True,True,True,0.0164,0.71826,brix_conflict
+Guava_fruit_0040,Guava,fruit_0040,Red guava,2,subsample_01;subsample_02,False,7.3,12.1,4.8,True,True,True,True,0.0189,0.470246,brix_conflict
+Guava_fruit_0041,Guava,fruit_0041,Red guava,2,subsample_01;subsample_02,False,9.1,10.2,1.1,True,True,True,True,0.0183,0.370863,brix_conflict
+Guava_fruit_0042,Guava,fruit_0042,Red guava,2,subsample_01;subsample_02,False,10.4,10.8,0.4,True,True,True,True,0.0292,0.361259,brix_conflict
+Guava_fruit_0043,Guava,fruit_0043,Red guava,2,subsample_01;subsample_02,False,9.2,9.3,0.1,True,True,True,True,0.0192,0.240463,brix_conflict
+Guava_fruit_0044,Guava,fruit_0044,Red guava,2,subsample_01;subsample_02,False,8.6,9.1,0.5,True,True,True,True,0.0175,0.255072,brix_conflict
+Guava_fruit_0045,Guava,fruit_0045,Red guava,2,subsample_01;subsample_02,False,10.9,11.0,0.1,True,True,True,True,0.0242,0.278196,brix_conflict
+Guava_fruit_0046,Guava,fruit_0046,Red guava,2,subsample_01;subsample_02,False,10.1,10.7,0.6,True,True,True,True,0.0222,0.365885,brix_conflict
+Guava_fruit_0047,Guava,fruit_0047,Red guava,2,subsample_01;subsample_02,False,9.2,9.4,0.2,True,True,True,True,0.035,0.447326,brix_conflict
+Guava_fruit_0048,Guava,fruit_0048,Red guava,2,subsample_01;subsample_02,False,10.5,10.6,0.1,True,True,True,True,0.0189,0.51292,brix_conflict
+Guava_fruit_0049,Guava,fruit_0049,Red guava,2,subsample_01;subsample_02,False,8.9,9.1,0.2,True,True,True,True,0.0225,0.373223,brix_conflict
+Guava_fruit_0050,Guava,fruit_0050,White guava,2,subsample_01;subsample_02,False,12.1,12.5,0.4,True,True,True,True,0.0206,0.320249,brix_conflict
+Guava_fruit_0051,Guava,fruit_0051,White guava,2,subsample_01;subsample_02,False,12.0,12.8,0.8,True,True,True,True,0.0183,0.23163,brix_conflict
+Guava_fruit_0052,Guava,fruit_0052,White guava,2,subsample_01;subsample_02,False,13.2,13.7,0.5,True,True,True,True,0.0183,0.349274,brix_conflict
+Guava_fruit_0053,Guava,fruit_0053,White guava,2,subsample_01;subsample_02,False,14.6,16.4,1.8,True,True,True,True,0.0167,0.501587,brix_conflict
+Guava_fruit_0054,Guava,fruit_0054,White guava,2,subsample_01;subsample_02,False,12.8,13.2,0.4,True,True,True,True,0.0189,0.466023,brix_conflict
+Guava_fruit_0055,Guava,fruit_0055,White guava,2,subsample_01;subsample_02,False,13.2,14.3,1.1,True,True,True,True,0.0208,0.484994,brix_conflict
+Guava_fruit_0056,Guava,fruit_0056,White guava,2,subsample_01;subsample_02,False,11.2,11.3,0.1,True,True,True,True,0.0175,0.593662,brix_conflict
+Guava_fruit_0057,Guava,fruit_0057,White guava,2,subsample_01;subsample_02,False,12.2,14.1,1.9,True,True,True,True,0.0142,0.577619,brix_conflict
+Guava_fruit_0058,Guava,fruit_0058,White guava,2,subsample_01;subsample_02,False,14.0,14.1,0.1,True,True,True,True,0.0194,0.529029,brix_conflict
+Guava_fruit_0059,Guava,fruit_0059,White guava,2,subsample_01;subsample_02,False,15.5,15.6,0.1,True,True,True,True,0.0175,0.632099,brix_conflict
+Guava_fruit_0060,Guava,fruit_0060,White guava,2,subsample_01;subsample_02,False,12.0,12.1,0.1,True,True,True,True,0.0206,0.67871,brix_conflict
+Guava_fruit_0061,Guava,fruit_0061,White guava,2,subsample_01;subsample_02,False,14.3,14.4,0.1,True,True,True,True,0.0167,0.481554,brix_conflict
+Guava_fruit_0062,Guava,fruit_0062,White guava,2,subsample_01;subsample_02,False,14.2,14.3,0.1,True,True,True,True,0.0233,0.550245,brix_conflict
+Guava_fruit_0063,Guava,fruit_0063,White guava,2,subsample_01;subsample_02,False,10.8,11.4,0.6,True,True,True,True,0.0181,0.380573,brix_conflict
+Guava_fruit_0064,Guava,fruit_0064,White guava,2,subsample_01;subsample_02,False,13.9,14.2,0.3,True,True,True,True,0.0397,0.326388,brix_conflict
+Guava_fruit_0065,Guava,fruit_0065,White guava,2,subsample_01;subsample_02,False,12.3,13.3,1.0,True,True,True,True,0.0183,0.419541,brix_conflict
+Guava_fruit_0066,Guava,fruit_0066,White guava,2,subsample_01;subsample_02,False,9.7,10.0,0.3,True,True,True,True,0.0167,0.183687,brix_conflict
+Guava_fruit_0067,Guava,fruit_0067,White guava,2,subsample_01;subsample_02,False,15.8,16.7,0.9,True,True,True,True,0.0175,0.702074,brix_conflict
+Guava_fruit_0068,Guava,fruit_0068,White guava,2,subsample_01;subsample_02,False,9.2,10.3,1.1,True,True,True,True,0.0175,0.306628,brix_conflict
+Guava_fruit_0069,Guava,fruit_0069,White guava,2,subsample_01;subsample_02,False,14.5,14.6,0.1,True,True,True,True,0.0172,0.331278,brix_conflict
+Guava_fruit_0070,Guava,fruit_0070,White guava,2,subsample_01;subsample_02,False,11.9,13.9,2.0,True,True,True,True,0.0189,0.395589,brix_conflict
+Guava_fruit_0071,Guava,fruit_0071,White guava,2,subsample_01;subsample_02,False,9.4,10.3,0.9,True,True,True,True,0.0167,0.514746,brix_conflict
+Guava_fruit_0072,Guava,fruit_0072,White guava,2,subsample_01;subsample_02,False,9.1,10.4,1.3,True,True,True,True,0.0164,0.465805,brix_conflict
+Guava_fruit_0073,Guava,fruit_0073,White guava,2,subsample_01;subsample_02,False,12.4,15.0,2.6,True,True,True,True,0.04,0.598008,brix_conflict
+Guava_fruit_0074,Guava,fruit_0074,White guava,2,subsample_01;subsample_02,False,14.0,14.1,0.1,True,True,True,True,0.0169,0.317825,brix_conflict
+Guava_fruit_0075,Guava,fruit_0075,White guava,2,subsample_01;subsample_02,False,14.4,14.5,0.1,True,True,True,True,0.0167,0.484123,brix_conflict
+Guava_fruit_0076,Guava,fruit_0076,White guava,2,subsample_01;subsample_02,False,11.1,11.9,0.8,True,True,True,True,0.0219,0.402441,brix_conflict
+Guava_fruit_0077,Guava,fruit_0077,White guava,2,subsample_01;subsample_02,False,11.9,13.0,1.1,True,True,True,True,0.0175,0.254314,brix_conflict
+Guava_fruit_0078,Guava,fruit_0078,White guava,2,subsample_01;subsample_02,False,13.6,13.9,0.3,True,True,True,True,0.0217,0.825421,brix_conflict
+Guava_fruit_0079,Guava,fruit_0079,White guava,2,subsample_01;subsample_02,False,13.3,13.5,0.2,True,True,True,True,0.0175,0.326045,brix_conflict
+Guava_fruit_0080,Guava,fruit_0080,White guava,2,subsample_01;subsample_02,False,14.0,14.5,0.5,True,True,True,True,0.0125,1.3699,brix_conflict
+Guava_fruit_0081,Guava,fruit_0081,White guava,2,subsample_01;subsample_02,False,14.3,14.4,0.1,True,True,True,True,0.0169,0.501075,brix_conflict
+Guava_fruit_0082,Guava,fruit_0082,White guava,2,subsample_01;subsample_02,False,12.1,13.5,1.4,True,True,True,True,0.0183,0.52786,brix_conflict
+Guava_fruit_0083,Guava,fruit_0083,White guava,2,subsample_01;subsample_02,False,13.7,15.3,1.6,True,True,True,True,0.0158,0.265112,brix_conflict
+Guava_fruit_0084,Guava,fruit_0084,White guava,2,subsample_01;subsample_02,False,14.0,14.2,0.2,True,True,True,True,0.0169,0.538875,brix_conflict
+Guava_fruit_0085,Guava,fruit_0085,White guava,2,subsample_01;subsample_02,False,10.3,11.9,1.6,True,True,True,True,0.0175,0.314926,brix_conflict
+Guava_fruit_0086,Guava,fruit_0086,White guava,2,subsample_01;subsample_02,False,11.8,12.1,0.3,True,True,True,True,0.0167,0.115293,brix_conflict
+Guava_fruit_0087,Guava,fruit_0087,White guava,2,subsample_01;subsample_02,False,9.4,10.2,0.8,True,True,True,True,0.0208,0.445398,brix_conflict
+Guava_fruit_0088,Guava,fruit_0088,Red guava,2,subsample_01;subsample_02,False,9.3,9.5,0.2,True,True,True,True,0.0231,0.440091,brix_conflict
+Guava_fruit_0089,Guava,fruit_0089,Red guava,2,subsample_01;subsample_02,False,7.5,8.8,1.3,True,True,True,True,0.0175,0.44498,brix_conflict
+Guava_fruit_0090,Guava,fruit_0090,Red guava,2,subsample_01;subsample_02,False,9.1,9.6,0.5,True,True,True,True,0.0203,0.68829,brix_conflict
+Guava_fruit_0091,Guava,fruit_0091,Red guava,2,subsample_01;subsample_02,False,8.5,8.8,0.3,True,True,True,True,0.0217,0.454323,brix_conflict
+Guava_fruit_0092,Guava,fruit_0092,Red guava,2,subsample_01;subsample_02,True,10.2,10.2,0.0,True,True,True,True,0.0256,0.409321,ok
+Guava_fruit_0093,Guava,fruit_0093,Red guava,2,subsample_01;subsample_02,False,7.4,8.6,1.2,True,True,True,True,0.0194,0.327787,brix_conflict
+Guava_fruit_0094,Guava,fruit_0094,Red guava,2,subsample_01;subsample_02,False,9.6,9.9,0.3,True,True,True,True,0.0189,0.332667,brix_conflict
+Guava_fruit_0095,Guava,fruit_0095,Red guava,2,subsample_01;subsample_02,False,7.4,7.8,0.4,True,True,True,True,0.0183,0.3666,brix_conflict
+Guava_fruit_0096,Guava,fruit_0096,Red guava,2,subsample_01;subsample_02,False,9.5,9.8,0.3,True,True,True,True,0.0158,0.260391,brix_conflict
+Guava_fruit_0097,Guava,fruit_0097,Red guava,2,subsample_01;subsample_02,False,7.7,8.0,0.3,True,True,True,True,0.0164,0.534154,brix_conflict
+Guava_fruit_0098,Guava,fruit_0098,Red guava,2,subsample_01;subsample_02,False,9.8,10.1,0.3,True,True,True,True,0.0178,0.332577,brix_conflict
+Guava_fruit_0099,Guava,fruit_0099,Red guava,2,subsample_01;subsample_02,True,10.3,10.3,0.0,True,True,True,True,0.0167,0.342391,ok
+Guava_fruit_0100,Guava,fruit_0100,Red guava,2,subsample_01;subsample_02,False,10.7,11.0,0.3,True,True,True,True,0.0164,0.210442,brix_conflict
+Guava_fruit_0101,Guava,fruit_0101,Thai guava,2,subsample_01;subsample_03,False,9.0,9.3,0.3,True,True,True,True,0.0333,0.506153,brix_conflict
+Guava_fruit_0102,Guava,fruit_0102,Thai guava,3,subsample_01;subsample_02;subsample_03,False,6.9,7.6,0.7,True,True,True,True,0.0453,0.334225,brix_conflict
+Guava_fruit_0103,Guava,fruit_0103,Red guava,2,subsample_01;subsample_02,False,8.3,8.4,0.1,True,True,True,True,0.0258,0.328674,brix_conflict
+Guava_fruit_0104,Guava,fruit_0104,Red guava,2,subsample_01;subsample_02,True,8.0,8.0,0.0,True,True,True,True,0.0244,0.283189,ok
+Guava_fruit_0105,Guava,fruit_0105,Red guava,2,subsample_01;subsample_02,False,9.3,9.9,0.6,True,True,True,True,0.0242,0.534124,brix_conflict
+Guava_fruit_0106,Guava,fruit_0106,White guava,3,subsample_01;subsample_02;subsample_03,False,10.1,11.4,1.3,True,True,True,True,0.0411,0.484366,brix_conflict
+Guava_fruit_0107,Guava,fruit_0107,White guava,2,subsample_01;subsample_02,False,10.9,11.4,0.5,True,True,True,True,0.0283,0.623249,brix_conflict
+Guava_fruit_0108,Guava,fruit_0108,White guava,2,subsample_01;subsample_02,False,10.3,10.5,0.2,True,True,True,True,0.0208,0.319111,brix_conflict
+Guava_fruit_0109,Guava,fruit_0109,Red guava,2,subsample_01;subsample_02,False,11.5,12.0,0.5,True,True,True,True,0.0647,0.385839,brix_conflict
+Guava_fruit_0110,Guava,fruit_0110,Red guava,2,subsample_01;subsample_02,False,9.5,9.8,0.3,True,True,True,True,0.0306,0.4386,brix_conflict
+Guava_fruit_0111,Guava,fruit_0111,Red guava,2,subsample_01;subsample_02,False,9.5,10.2,0.7,True,True,True,True,0.0756,0.566132,brix_conflict
+Guava_fruit_0112,Guava,fruit_0112,Red guava,3,subsample_01;subsample_02;subsample_03,False,7.1,7.6,0.5,True,True,True,True,0.0614,0.616076,brix_conflict
+Guava_fruit_0113,Guava,fruit_0113,Red guava,2,subsample_01;subsample_02,False,8.4,8.5,0.1,True,True,True,True,0.0225,0.302839,brix_conflict
+Guava_fruit_0114,Guava,fruit_0114,White guava,2,subsample_01;subsample_02,False,12.8,13.2,0.4,True,True,True,True,0.1292,0.403555,brix_conflict
+Guava_fruit_0115,Guava,fruit_0115,White guava,2,subsample_01;subsample_02,False,11.9,12.2,0.3,True,True,True,True,0.035,0.299531,brix_conflict
+Guava_fruit_0116,Guava,fruit_0116,White guava,2,subsample_01;subsample_02,False,11.5,12.7,1.2,True,True,True,True,0.0261,0.536824,brix_conflict
+Guava_fruit_0117,Guava,fruit_0117,White guava,2,subsample_01;subsample_02,False,12.7,13.0,0.3,True,True,True,True,0.0394,0.622759,brix_conflict
+Guava_fruit_0118,Guava,fruit_0118,White guava,2,subsample_01;subsample_02,False,12.8,13.1,0.3,True,True,True,True,0.1047,0.362365,brix_conflict
+Guava_fruit_0119,Guava,fruit_0119,White guava,2,subsample_01;subsample_02,False,11.9,12.6,0.7,True,True,True,True,0.0608,0.667091,brix_conflict
+Guava_fruit_0120,Guava,fruit_0120,White guava,2,subsample_01;subsample_02,False,11.4,11.7,0.3,True,True,True,True,0.0619,0.415945,brix_conflict
+Guava_fruit_0121,Guava,fruit_0121,White guava,2,subsample_01;subsample_02,False,13.1,13.4,0.3,True,True,True,True,0.0253,0.490646,brix_conflict
+Guava_fruit_0122,Guava,fruit_0122,White guava,2,subsample_01;subsample_02,False,11.4,11.7,0.3,True,True,True,True,0.0319,0.516732,brix_conflict
+Guava_fruit_0123,Guava,fruit_0123,White guava,2,subsample_01;subsample_02,True,10.3,10.3,0.0,True,True,True,True,0.0414,0.310437,ok
+Guava_fruit_0124,Guava,fruit_0124,White guava,2,subsample_01;subsample_02,False,12.0,12.3,0.3,True,True,True,True,0.0222,0.430413,brix_conflict
+Guava_fruit_0125,Guava,fruit_0125,White guava,2,subsample_01;subsample_02,False,13.6,14.4,0.8,True,True,True,True,0.0233,0.553388,brix_conflict
+Guava_fruit_0126,Guava,fruit_0126,White guava,2,subsample_01;subsample_02,False,11.5,12.6,1.1,True,True,True,True,0.0389,0.548368,brix_conflict
+Guava_fruit_0127,Guava,fruit_0127,Red guava,2,subsample_01;subsample_02,False,8.1,9.0,0.9,True,True,True,True,0.0197,0.201446,brix_conflict
+Guava_fruit_0128,Guava,fruit_0128,Red guava,2,subsample_01;subsample_02,False,8.1,9.0,0.9,True,True,True,True,0.0217,0.298952,brix_conflict
+Guava_fruit_0129,Guava,fruit_0129,Red guava,2,subsample_01;subsample_02,False,11.0,11.2,0.2,True,True,True,True,0.0219,0.590832,brix_conflict
+Guava_fruit_0130,Guava,fruit_0130,Red guava,2,subsample_01;subsample_02,False,8.4,9.2,0.8,True,True,True,True,0.0261,0.372162,brix_conflict
+Guava_fruit_0131,Guava,fruit_0131,Red guava,2,subsample_01;subsample_02,False,9.6,10.3,0.7,True,True,True,True,0.0306,0.553471,brix_conflict
+Guava_fruit_0132,Guava,fruit_0132,Red guava,2,subsample_01;subsample_02,False,10.4,10.8,0.4,True,True,True,True,0.0219,0.272918,brix_conflict
+Guava_fruit_0133,Guava,fruit_0133,Red guava,2,subsample_01;subsample_02,False,9.4,11.1,1.7,True,True,True,True,0.0264,0.456961,brix_conflict
+Guava_fruit_0134,Guava,fruit_0134,Red guava,2,subsample_01;subsample_02,False,8.1,8.5,0.4,True,True,True,True,0.0253,0.252281,brix_conflict
+Guava_fruit_0135,Guava,fruit_0135,White guava,1,subsample_02,True,5.5,5.5,0.0,True,True,True,True,0.0,0.0,ok
+Guava_fruit_0136,Guava,fruit_0136,White guava,2,subsample_01;subsample_02,False,9.2,11.0,1.8,True,True,True,True,0.0297,0.577707,brix_conflict
+Guava_fruit_0137,Guava,fruit_0137,Red guava,2,subsample_01;subsample_02,False,11.3,11.5,0.2,True,True,True,True,0.0319,0.363482,brix_conflict
+Guava_fruit_0138,Guava,fruit_0138,White guava,2,subsample_01;subsample_02,False,13.4,13.8,0.4,True,True,True,True,0.0447,0.304449,brix_conflict
+Guava_fruit_0139,Guava,fruit_0139,White guava,2,subsample_01;subsample_02,False,12.7,14.3,1.6,True,True,True,True,0.03,0.631964,brix_conflict
+Guava_fruit_0140,Guava,fruit_0140,Red guava,2,subsample_01;subsample_02,False,7.3,12.1,4.8,True,True,True,True,0.0242,0.177248,brix_conflict
+Guava_fruit_0141,Guava,fruit_0141,Red guava,2,subsample_01;subsample_02,False,9.1,10.2,1.1,True,True,True,True,0.0275,0.174575,brix_conflict
+Guava_fruit_0142,Guava,fruit_0142,Red guava,2,subsample_01;subsample_02,False,10.4,10.8,0.4,True,True,True,True,0.0325,0.414325,brix_conflict
+Guava_fruit_0143,Guava,fruit_0143,Red guava,2,subsample_01;subsample_02,False,9.2,9.3,0.1,True,True,True,True,0.03,0.571098,brix_conflict
+Guava_fruit_0144,Guava,fruit_0144,Red guava,2,subsample_01;subsample_02,False,8.6,9.1,0.5,True,True,True,True,0.025,0.207462,brix_conflict
+Guava_fruit_0145,Guava,fruit_0145,Red guava,2,subsample_01;subsample_02,False,10.9,11.0,0.1,True,True,True,True,0.0242,0.415538,brix_conflict
+Guava_fruit_0146,Guava,fruit_0146,Red guava,2,subsample_01;subsample_02,False,10.1,10.7,0.6,True,True,True,True,0.0242,0.367327,brix_conflict
+Guava_fruit_0147,Guava,fruit_0147,Red guava,2,subsample_01;subsample_02,False,9.2,9.4,0.2,True,True,True,True,0.0267,0.41181,brix_conflict
+Guava_fruit_0148,Guava,fruit_0148,Red guava,2,subsample_01;subsample_02,False,10.5,10.6,0.1,True,True,True,True,0.0233,0.618713,brix_conflict
+Guava_fruit_0149,Guava,fruit_0149,Red guava,2,subsample_01;subsample_02,False,8.9,9.1,0.2,True,True,True,True,0.0267,0.142114,brix_conflict
+Guava_fruit_0150,Guava,fruit_0150,White guava,2,subsample_01;subsample_02,False,12.1,12.5,0.4,True,True,True,True,0.0275,0.217892,brix_conflict
+Guava_fruit_0151,Guava,fruit_0151,White guava,2,subsample_01;subsample_02,False,12.0,12.8,0.8,True,True,True,True,0.0233,0.441392,brix_conflict
+Guava_fruit_0152,Guava,fruit_0152,White guava,2,subsample_01;subsample_02,False,13.2,13.7,0.5,True,True,True,True,0.0225,0.284684,brix_conflict
+Guava_fruit_0153,Guava,fruit_0153,White guava,2,subsample_01;subsample_02,False,14.6,16.4,1.8,True,True,True,True,0.0236,0.336823,brix_conflict
+Guava_fruit_0154,Guava,fruit_0154,White guava,2,subsample_01;subsample_02,False,12.8,13.2,0.4,True,True,True,True,0.0233,0.528297,brix_conflict
+Guava_fruit_0155,Guava,fruit_0155,White guava,2,subsample_01;subsample_02,False,13.2,14.3,1.1,True,True,True,True,0.0244,0.203901,brix_conflict
+Guava_fruit_0156,Guava,fruit_0156,White guava,2,subsample_01;subsample_02,False,11.2,11.3,0.1,True,True,True,True,0.0214,0.394468,brix_conflict
+Guava_fruit_0157,Guava,fruit_0157,White guava,2,subsample_01;subsample_02,False,12.2,14.1,1.9,True,True,True,True,0.0228,0.384074,brix_conflict
+Guava_fruit_0158,Guava,fruit_0158,White guava,2,subsample_01;subsample_02,False,14.0,14.1,0.1,True,True,True,True,0.0239,0.336661,brix_conflict
+Guava_fruit_0159,Guava,fruit_0159,White guava,2,subsample_01;subsample_02,False,15.5,15.6,0.1,True,True,True,True,0.0225,0.371945,brix_conflict
+Guava_fruit_0160,Guava,fruit_0160,Indian,2,subsample_01;subsample_02,False,6.0,6.5,0.5,True,True,True,True,0.0172,0.356428,brix_conflict
+Mango_fruit_0001,Mango,fruit_0001,Neelam,2,subsample_01;subsample_02,False,22.3,23.25,0.95,True,True,True,True,0.0186,0.281836,brix_conflict
+Mango_fruit_0002,Mango,fruit_0002,Neelam,2,subsample_01;subsample_02,False,18.39,27.9,9.51,True,True,True,True,0.0169,0.327114,brix_conflict
+Mango_fruit_0003,Mango,fruit_0003,Neelam,2,subsample_01;subsample_02,False,26.88,26.91,0.03,True,True,True,True,0.0136,0.29581,brix_conflict
+Mango_fruit_0004,Mango,fruit_0004,Totapuri,2,subsample_01;subsample_02,False,15.56,17.13,1.57,True,True,True,True,0.0178,0.431853,brix_conflict
+Mango_fruit_0005,Mango,fruit_0005,Totapuri,2,subsample_01;subsample_02,False,18.95,19.19,0.24,True,True,True,True,0.0175,0.26014,brix_conflict
+Mango_fruit_0006,Mango,fruit_0006,Totapuri,2,subsample_01;subsample_02,False,20.52,21.46,0.94,True,True,True,True,0.0203,0.397485,brix_conflict
+Mango_fruit_0007,Mango,fruit_0007,Totapuri,2,subsample_01;subsample_02,False,18.6,18.8,0.2,True,True,True,True,0.0289,0.551598,brix_conflict
+Mango_fruit_0008,Mango,fruit_0008,Totapuri,2,subsample_01;subsample_02,False,16.6,16.7,0.1,True,True,True,True,0.0192,0.29624,brix_conflict
+Mango_fruit_0009,Mango,fruit_0009,Totapuri,2,subsample_01;subsample_02,False,17.8,18.3,0.5,True,True,True,True,0.0178,0.257269,brix_conflict
+Mango_fruit_0010,Mango,fruit_0010,Totapuri,2,subsample_01;subsample_02,False,15.1,16.5,1.4,True,True,True,True,0.0194,0.27829,brix_conflict
+Mango_fruit_0011,Mango,fruit_0011,Totapuri,3,subsample_01;subsample_02;subsample_03,False,18.7,20.1,1.4,True,True,True,True,0.0486,0.305607,brix_conflict
+Mango_fruit_0012,Mango,fruit_0012,Totapuri,2,subsample_01;subsample_02,False,14.8,15.4,0.6,True,True,True,True,0.0225,0.525685,brix_conflict
+Mango_fruit_0013,Mango,fruit_0013,Totapuri,2,subsample_01;subsample_02,False,16.5,16.7,0.2,True,True,True,True,0.0206,0.225097,brix_conflict
+Mango_fruit_0014,Mango,fruit_0014,Totapuri,2,subsample_01;subsample_02,False,13.9,14.9,1.0,True,True,True,True,0.0192,0.257032,brix_conflict
+Mango_fruit_0015,Mango,fruit_0015,Totapuri,3,subsample_01;subsample_02;subsample_03,False,13.6,16.7,3.1,True,True,True,True,0.0411,0.622375,brix_conflict
+Mango_fruit_0016,Mango,fruit_0016,Totapuri,2,subsample_01;subsample_02,False,18.2,19.2,1.0,True,True,True,True,0.0194,0.330318,brix_conflict
+Mango_fruit_0017,Mango,fruit_0017,Totapuri,2,subsample_01;subsample_02,False,15.1,15.3,0.2,True,True,True,True,0.0183,0.24997,brix_conflict
+Mango_fruit_0018,Mango,fruit_0018,Totapuri,3,subsample_01;subsample_02;subsample_03,False,13.4,14.5,1.1,True,True,True,True,0.07,0.443533,brix_conflict
+Mango_fruit_0019,Mango,fruit_0019,Totapuri,3,subsample_01;subsample_02;subsample_03,False,19.1,21.4,2.3,True,True,True,True,0.0497,0.264477,brix_conflict
+Mango_fruit_0020,Mango,fruit_0020,Totapuri,3,subsample_01;subsample_02;subsample_03,False,15.7,17.4,1.7,True,True,True,True,0.0417,0.441908,brix_conflict
+Mango_fruit_0021,Mango,fruit_0021,Totapuri,2,subsample_01;subsample_02,False,10.9,12.8,1.9,True,True,True,True,0.02,0.306838,brix_conflict
+Mango_fruit_0022,Mango,fruit_0022,Totapuri,2,subsample_01;subsample_02,False,17.3,17.7,0.4,True,True,True,True,0.0164,0.196857,brix_conflict
+Mango_fruit_0023,Mango,fruit_0023,Totapuri,3,subsample_01;subsample_02;subsample_03,False,15.4,17.6,2.2,True,True,True,True,0.0419,0.187266,brix_conflict
+Mango_fruit_0024,Mango,fruit_0024,Totapuri,3,subsample_01;subsample_02;subsample_03,False,13.0,14.6,1.6,True,True,True,True,0.0625,0.728829,brix_conflict
+Mango_fruit_0025,Mango,fruit_0025,Totapuri,3,subsample_01;subsample_02;subsample_03,False,14.6,16.4,1.8,True,True,True,True,0.0464,0.562476,brix_conflict
+Mango_fruit_0026,Mango,fruit_0026,Totapuri,3,subsample_01;subsample_02;subsample_03,False,15.4,16.7,1.3,True,True,True,True,0.0433,0.560292,brix_conflict
+Mango_fruit_0027,Mango,fruit_0027,Neelam,2,subsample_01;subsample_02,False,24.5,25.6,1.1,True,True,True,True,0.0208,0.48851,brix_conflict
+Mango_fruit_0028,Mango,fruit_0028,Neelam,2,subsample_01;subsample_02,False,28.8,29.7,0.9,True,True,True,True,0.0169,0.426015,brix_conflict
+Mango_fruit_0029,Mango,fruit_0029,Neelam,2,subsample_01;subsample_02,False,22.8,23.4,0.6,True,True,True,True,0.0183,0.240722,brix_conflict
+Mango_fruit_0030,Mango,fruit_0030,Neelam,2,subsample_01;subsample_02,False,19.9,21.0,1.1,True,True,True,True,0.0183,0.273853,brix_conflict
+Mango_fruit_0031,Mango,fruit_0031,Neelam,2,subsample_01;subsample_02,False,25.4,26.7,1.3,True,True,True,True,0.0503,0.412831,brix_conflict
+Mango_fruit_0032,Mango,fruit_0032,Neelam,2,subsample_01;subsample_02,False,24.6,25.5,0.9,True,True,True,True,0.0469,0.36642,brix_conflict
+Mango_fruit_0033,Mango,fruit_0033,Neelam,2,subsample_01;subsample_02,False,27.3,27.7,0.4,True,True,True,True,0.0219,0.328329,brix_conflict
+Mango_fruit_0034,Mango,fruit_0034,Neelam,2,subsample_01;subsample_02,False,22.8,26.2,3.4,True,True,True,True,0.0469,0.219948,brix_conflict
+Mango_fruit_0035,Mango,fruit_0035,Neelam,2,subsample_01;subsample_02,False,26.9,27.7,0.8,True,True,True,True,0.0392,0.279252,brix_conflict
+Mango_fruit_0036,Mango,fruit_0036,Neelam,2,subsample_01;subsample_02,False,28.8,29.1,0.3,True,True,True,True,0.0294,0.231385,brix_conflict
+Mango_fruit_0037,Mango,fruit_0037,Neelam,2,subsample_01;subsample_02,False,25.4,26.6,1.2,True,True,True,True,0.0286,0.492229,brix_conflict
+Mango_fruit_0038,Mango,fruit_0038,Neelam,2,subsample_01;subsample_02,False,26.5,27.1,0.6,True,True,True,True,0.05,0.445384,brix_conflict
+Mango_fruit_0039,Mango,fruit_0039,Neelam,2,subsample_01;subsample_02,False,22.1,24.1,2.0,True,True,True,True,0.0386,0.532966,brix_conflict
+Mango_fruit_0040,Mango,fruit_0040,Neelam,2,subsample_01;subsample_02,False,28.8,29.8,1.0,True,True,True,True,0.0397,0.486867,brix_conflict
+Mango_fruit_0041,Mango,fruit_0041,Neelam,2,subsample_01;subsample_02,False,18.8,18.9,0.1,True,True,True,True,0.025,0.382625,brix_conflict
+Mango_fruit_0042,Mango,fruit_0042,Neelam,2,subsample_01;subsample_02,False,26.1,30.1,4.0,True,True,True,True,0.0261,0.36873,brix_conflict
+Mango_fruit_0043,Mango,fruit_0043,Neelam,2,subsample_01;subsample_02,False,24.5,25.0,0.5,True,True,True,True,0.0236,0.367468,brix_conflict
+Mango_fruit_0044,Mango,fruit_0044,Neelam,2,subsample_01;subsample_02,False,25.3,26.7,1.4,True,True,True,True,0.0739,0.327805,brix_conflict
+Mango_fruit_0045,Mango,fruit_0045,Neelam,2,subsample_01;subsample_02,False,24.8,27.3,2.5,True,True,True,True,0.0286,0.350945,brix_conflict
+Mango_fruit_0046,Mango,fruit_0046,Neelam,2,subsample_01;subsample_02,False,28.4,29.5,1.1,True,True,True,True,0.0353,0.589737,brix_conflict
+Mango_fruit_0047,Mango,fruit_0047,Neelam,2,subsample_01;subsample_02,False,25.1,25.8,0.7,True,True,True,True,0.0225,0.319546,brix_conflict
+Mango_fruit_0048,Mango,fruit_0048,Neelam,2,subsample_01;subsample_02,False,26.12,26.3,0.18,True,True,True,True,0.0186,0.157842,brix_conflict
+Mango_fruit_0049,Mango,fruit_0049,Neelam,2,subsample_01;subsample_02,False,25.9,26.88,0.98,True,True,True,True,0.0172,0.004976,brix_conflict
+Mango_fruit_0050,Mango,fruit_0050,Neelam,2,subsample_01;subsample_02,False,27.3,27.9,0.6,True,True,True,True,0.0197,0.172159,brix_conflict
+Mango_fruit_0051,Mango,fruit_0051,Totapuri,2,subsample_01;subsample_02,False,19.93,20.38,0.45,True,True,True,True,0.025,0.301597,brix_conflict
+Mango_fruit_0052,Mango,fruit_0052,Totapuri,2,subsample_01;subsample_02,False,17.95,18.12,0.17,True,True,True,True,0.0206,0.69497,brix_conflict
+Mango_fruit_0053,Mango,fruit_0053,Totapuri,3,subsample_01;subsample_02;subsample_03,False,15.9,17.0,1.1,True,True,True,True,0.0706,0.600216,brix_conflict

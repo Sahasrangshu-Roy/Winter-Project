@@ -1,0 +1,127 @@
+# Configuration for Fruit Brix Prediction Data-Processing Pipeline
+
+
+paths:
+  raw_fruit_dirs:
+    Guava: "../organized_fruit_csvs/Guava"
+    Mango: "../organized_fruit_csvs/Mango"
+  raw_reference_dir: "../organized_fruit_csvs/reference"
+  processed_dir: "data/processed"
+  reports_dir: "data/reports"
+  logs_dir: "logs"
+  variety_mapping_file: "config/variety_mapping.csv"
+
+# 18 spectral wavelengths in nanometers (sorted ascending)
+wavelengths:
+  - 410
+  - 435
+  - 460
+  - 485
+  - 510
+  - 535
+  - 560
+  - 585
+  - 610
+  - 645
+  - 680
+  - 705
+  - 730
+  - 760
+  - 810
+  - 860
+  - 900
+  - 940
+
+channel_to_wavelength:
+  A: 410
+  B: 435
+  C: 460
+  D: 485
+  E: 510
+  F: 535
+  G: 560
+  H: 585
+  R: 610
+  I: 645
+  S: 680
+  J: 705
+  T: 730
+  U: 760
+  V: 810
+  W: 860
+  K: 900
+  L: 940
+
+# Expected CSV schema columns
+schema:
+  metadata_columns:
+    - sample_id
+    - sample_name
+    - variant
+    - status
+    - submitted_by
+    - sub_sample_number
+    - brix_value
+    - sub_sample_notes
+    - row_number
+    - reading_id
+    - received_at
+    - channel_id
+    - device_id
+  spectral_channels:
+    - A
+    - B
+    - C
+    - D
+    - E
+    - F
+    - G
+    - H
+    - R
+    - I
+    - S
+    - J
+    - T
+    - U
+    - V
+    - W
+    - K
+    - L
+  expected_readings_per_file: 30
+
+# Filename parsing regexes
+parsing:
+  fruit_filename_regex: "^(?P<variety>.+?)__(?P<fruit_id>fruit_\\d+)__(?P<subsample_id>subsample_\\d+)\\.csv$"
+  reference_filename_regex: "^(?P<ref_type>white|dark)_(?P<date>\\d{4}-\\d{2}-\\d{2})_device_(?P<device_id>\\d+)_channel_(?P<channel_id>\\d+)\\.csv$"
+  timestamp_column: "received_at"
+  timestamp_meaning: "ISO-8601 acquisition/upload timestamp with +05:30 timezone offset from instrument/app"
+
+fruit_types:
+  - Guava
+  - Mango
+
+# Reference matching policy
+reference_matching:
+  white_reference:
+    enabled: true
+    require_same_device: true
+    require_same_channel: true
+    allow_future_reference: false
+    selection_rule: "latest_preceding"  # argmax t_r subject to t_r <= t_s
+    unmatched_status: "no_matching_preceding_reference"
+  dark_reference:
+    # Dark references exist in organized_fruit_csvs/reference/ (9 files).
+    # Policy: match using the same latest-preceding same-device same-channel rule
+    # and compute optional dark_white_od_* features alongside white_od_* features,
+    # flagging any channel where (I - D <= 0) or (W - D <= 0) as NaN.
+    enabled: true
+    require_same_device: true
+    require_same_channel: true
+    allow_future_reference: false
+    selection_rule: "latest_preceding"
+    unmatched_status: "no_matching_preceding_reference"
+
+# Quality-control tolerances
+tolerances:
+  brix_consistency_atol: 1.0e-6
+  duplicate_spectral_atol: 1.0e-9

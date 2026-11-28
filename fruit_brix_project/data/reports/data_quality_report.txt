@@ -1,0 +1,75 @@
+DATA QUALITY ASSURANCE REPORT
+================================================================================
+
+A. DATASET INTEGRITY
+  Master table rows (subsamples): 442
+  Unique physical fruits (fruit_group_id): 213
+  Duplicate sample_row_id: 0
+  Duplicate source_filename: 0
+  Missing identifiers: 0
+  Missing Brix values: 0
+
+B. REFERENCE INTEGRITY
+  White-ref matched: 440 / 442 (99.55%)
+  White-ref unmatched: 2
+  Unique white references used: 8
+  Future white refs matched: 0 (must be 0)
+  Device mismatches: 0 (must be 0)
+  Channel mismatches: 0 (must be 0)
+  Unmatched sample_row_ids: ['Guava__fruit_0160__subsample_01', 'Guava__fruit_0160__subsample_02']
+
+C. BRIX INTEGRITY BY FRUIT TYPE & HARMONISED VARIETY
+  Subsamples with inconsistent Brix: 0
+  Physical fruits with conflicting Brix across subsamples: 206
+                               count    min  median       mean    max
+fruit_type variety_harmonised                                        
+Guava      Indian                  2   6.00    6.25   6.250000   6.50
+           Red guava             136   7.10    9.40   9.481618  12.10
+           Thai guava             11   6.90    7.60   8.090909   9.30
+           White guava           177   5.50   12.70  12.476271  16.70
+Mango      Neelam                 54  18.39   26.16  25.687593  30.10
+           Totapuri               62  10.90   16.65  16.712742  21.46
+
+D. VARIETY INTEGRITY
+  Unmapped variety rows: 0
+fruit_type  variety_original  variety_harmonised
+Guava       Indian            Indian                  2
+            Red guava         Red guava             136
+            Thai guava        Thai guava              3
+            Thailand          Thai guava              5
+            Thailand guava    Thai guava              3
+            White             White guava             7
+            White guava       White guava           170
+Mango       Neelam            Neelam                 54
+            Totapuri          Totapuri               60
+            Totapuri-3        Totapuri                2
+
+E. REFERENCE TIME-GAP DISTRIBUTION (HOURS)
+  min: 0.0458 h
+  p25: 1.5051 h
+  median: 381.1097 h
+  mean: 265.8038 h
+  p75: 408.6519 h
+  p95: 457.2548 h
+  max: 457.8597 h
+  sd: 194.8247 h
+
+F. SPECTRAL INTEGRITY BY WAVELENGTH
+  410 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=5, dark_od_na=184
+  435 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=5, dark_od_na=30
+  460 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=8, dark_od_na=43
+  485 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=8, dark_od_na=29
+  510 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=8, dark_od_na=28
+  535 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=8, dark_od_na=28
+  560 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=0, dark_od_na=48
+  585 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=0, dark_od_na=28
+  610 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=9, dark_od_na=29
+  645 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=0, dark_od_na=28
+  680 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=9, dark_od_na=28
+  705 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=0, dark_od_na=28
+  730 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=261, dark_od_na=28
+  760 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=103, dark_od_na=28
+  810 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=139, dark_od_na=29
+  860 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=278, dark_od_na=29
+  900 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=359, dark_od_na=28
+  940 nm: raw_na=0, raw<=0=0, white_od_na=2, white_od<0(valid)=166, dark_od_na=28

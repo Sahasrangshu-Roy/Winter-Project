@@ -1,0 +1,52 @@
+DATASET SCHEMA REPORT
+================================================================================
+
+1. DISCOVERED COLUMN SIGNATURES
+Signature #1 (classifications: ['dark_reference', 'fruit_sample', 'white_reference']):
+  sample_id,sample_name,variant,status,submitted_by,sub_sample_number,brix_value,sub_sample_notes,row_number,reading_id,received_at,channel_id,device_id,A,B,C,D,E,F,G,H,R,I,S,J,T,U,V,W,K,L
+
+2. CHANNEL-TO-WAVELENGTH MAPPING (from config)
+  A -> 410 nm
+  B -> 435 nm
+  C -> 460 nm
+  D -> 485 nm
+  E -> 510 nm
+  F -> 535 nm
+  G -> 560 nm
+  H -> 585 nm
+  R -> 610 nm
+  I -> 645 nm
+  S -> 680 nm
+  J -> 705 nm
+  T -> 730 nm
+  U -> 760 nm
+  V -> 810 nm
+  W -> 860 nm
+  K -> 900 nm
+  L -> 940 nm
+
+3. REPRESENTATIVE FILE HEADS (first 3 rows)
+
+--- Guava: Indian__fruit_0160__subsample_01.csv (31 columns) ---
+Columns: ['sample_id', 'sample_name', 'variant', 'status', 'submitted_by', 'sub_sample_number', 'brix_value', 'sub_sample_notes', 'row_number', 'reading_id', 'received_at', 'channel_id', 'device_id', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'R', 'I', 'S', 'J', 'T', 'U', 'V', 'W', 'K', 'L']
+  Row 1: {'sample_id': 'kp-0002', 'sample_name': 'Guava_test', 'variant': 'Indian', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 6, 'sub_sample_notes': nan, 'row_number': 1, 'reading_id': 631, 'received_at': '2026-07-30T15:24:32+05:30', 'channel_id': 1, 'device_id': 1, 'A': 832.662, 'B': 423.9111, 'C': 1099.332, 'D': 0.0, 'E': 1053.372, 'F': 2620.232, 'G': 215.3278, 'H': 194.966, 'R': 1712.643, 'I': 72.82632, 'S': 377.5546, 'J': 83.6997, 'T': 568.097, 'U': 327.9849, 'V': 846.9609, 'W': 1552.254, 'K': 707.5955, 'L': 273.5819}
+  Row 2: {'sample_id': 'kp-0002', 'sample_name': 'Guava_test', 'variant': 'Indian', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 6, 'sub_sample_notes': nan, 'row_number': 2, 'reading_id': 632, 'received_at': '2026-07-30T15:24:32+05:30', 'channel_id': 1, 'device_id': 1, 'A': 833.4604, 'B': 424.8789, 'C': 1100.255, 'D': 0.0, 'E': 1054.907, 'F': 2620.232, 'G': 215.3278, 'H': 194.4834, 'R': 1709.195, 'I': 72.82632, 'S': 407.5987, 'J': 90.48616, 'T': 589.0269, 'U': 338.7133, 'V': 840.1374, 'W': 1543.509, 'K': 706.3486, 'L': 275.5086}
+  Row 3: {'sample_id': 'kp-0002', 'sample_name': 'Guava_test', 'variant': 'Indian', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 6, 'sub_sample_notes': nan, 'row_number': 3, 'reading_id': 633, 'received_at': '2026-07-30T15:24:32+05:30', 'channel_id': 1, 'device_id': 1, 'A': 832.662, 'B': 424.8789, 'C': 1100.255, 'D': 0.0, 'E': 1053.372, 'F': 2618.827, 'G': 215.3278, 'H': 194.4834, 'R': 1708.045, 'I': 72.82632, 'S': 413.6075, 'J': 91.61723, 'T': 592.7643, 'U': 340.246, 'V': 837.5786, 'W': 1538.043, 'K': 706.3486, 'L': 276.4719}
+
+--- Mango: Neelam__fruit_0001__subsample_01.csv (31 columns) ---
+Columns: ['sample_id', 'sample_name', 'variant', 'status', 'submitted_by', 'sub_sample_number', 'brix_value', 'sub_sample_notes', 'row_number', 'reading_id', 'received_at', 'channel_id', 'device_id', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'R', 'I', 'S', 'J', 'T', 'U', 'V', 'W', 'K', 'L']
+  Row 1: {'sample_id': 'kp-0005', 'sample_name': 'Mango1', 'variant': 'Neelam', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 23.25, 'sub_sample_notes': nan, 'row_number': 1, 'reading_id': 931, 'received_at': '2026-08-01T16:26:09+05:30', 'channel_id': 1, 'device_id': 1, 'A': 1080.146, 'B': 483.9167, 'C': 1016.259, 'D': 506.061, 'E': 998.9007, 'F': 2331.515, 'G': 304.4794, 'H': 380.7629, 'R': 4783.906, 'I': 268.417, 'S': 1316.934, 'J': 108.9604, 'T': 420.0927, 'U': 299.631, 'V': 1041.429, 'W': 1873.636, 'K': 735.6499, 'L': 315.9679}
+  Row 2: {'sample_id': 'kp-0005', 'sample_name': 'Mango1', 'variant': 'Neelam', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 23.25, 'sub_sample_notes': nan, 'row_number': 2, 'reading_id': 932, 'received_at': '2026-08-01T16:26:09+05:30', 'channel_id': 1, 'device_id': 1, 'A': 1078.549, 'B': 483.9167, 'C': 1015.336, 'D': 506.061, 'E': 996.5991, 'F': 2328.002, 'G': 303.9922, 'H': 380.2803, 'R': 4777.009, 'I': 268.417, 'S': 1316.934, 'J': 108.9604, 'T': 419.3453, 'U': 299.631, 'V': 1030.341, 'W': 1861.611, 'K': 734.403, 'L': 316.9312}
+  Row 3: {'sample_id': 'kp-0005', 'sample_name': 'Mango1', 'variant': 'Neelam', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 23.25, 'sub_sample_notes': nan, 'row_number': 3, 'reading_id': 933, 'received_at': '2026-08-01T16:26:09+05:30', 'channel_id': 1, 'device_id': 1, 'A': 1076.952, 'B': 483.9167, 'C': 1014.413, 'D': 506.061, 'E': 995.0646, 'F': 2325.192, 'G': 303.9922, 'H': 379.7977, 'R': 4771.262, 'I': 268.0009, 'S': 1316.934, 'J': 108.9604, 'T': 420.0927, 'U': 299.631, 'V': 1026.929, 'W': 1858.332, 'K': 734.403, 'L': 317.8945}
+
+--- dark_reference: dark_2026-08-01_device_1_channel_1.csv (31 columns) ---
+Columns: ['sample_id', 'sample_name', 'variant', 'status', 'submitted_by', 'sub_sample_number', 'brix_value', 'sub_sample_notes', 'row_number', 'reading_id', 'received_at', 'channel_id', 'device_id', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'R', 'I', 'S', 'J', 'T', 'U', 'V', 'W', 'K', 'L']
+  Row 1: {'sample_id': 'kp-0003', 'sample_name': 'Dark', 'variant': 'Dark', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 0, 'sub_sample_notes': 'Dark', 'row_number': 1, 'reading_id': 811, 'received_at': '2026-08-01T14:54:43+05:30', 'channel_id': 1, 'device_id': 1, 'A': 693.752, 'B': 194.5345, 'C': 557.5115, 'D': 101.9275, 'E': 187.198, 'F': 301.3618, 'G': 46.28086, 'H': 45.36338, 'R': 193.1034, 'I': 27.04978, 'S': 75.11033, 'J': 12.06482, 'T': 19.4349, 'U': 16.85904, 'V': 39.23484, 'W': 53.56369, 'K': 23.69042, 'L': 19.26633}
+  Row 2: {'sample_id': 'kp-0003', 'sample_name': 'Dark', 'variant': 'Dark', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 0, 'sub_sample_notes': 'Dark', 'row_number': 2, 'reading_id': 812, 'received_at': '2026-08-01T14:54:43+05:30', 'channel_id': 1, 'device_id': 1, 'A': 692.9537, 'B': 195.5024, 'C': 557.5115, 'D': 101.9275, 'E': 187.198, 'F': 300.6593, 'G': 46.28086, 'H': 44.88079, 'R': 193.1034, 'I': 27.04978, 'S': 75.11033, 'J': 12.06482, 'T': 18.6874, 'U': 16.85904, 'V': 38.38191, 'W': 53.56369, 'K': 23.69042, 'L': 19.26633}
+  Row 3: {'sample_id': 'kp-0003', 'sample_name': 'Dark', 'variant': 'Dark', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 1, 'brix_value': 0, 'sub_sample_notes': 'Dark', 'row_number': 3, 'reading_id': 813, 'received_at': '2026-08-01T14:54:43+05:30', 'channel_id': 1, 'device_id': 1, 'A': 692.1553, 'B': 195.5024, 'C': 557.5115, 'D': 101.9275, 'E': 186.4308, 'F': 300.6593, 'G': 46.28086, 'H': 44.88079, 'R': 193.1034, 'I': 27.04978, 'S': 75.11033, 'J': 12.06482, 'T': 19.4349, 'U': 16.85904, 'V': 38.38191, 'W': 53.56369, 'K': 23.69042, 'L': 19.26633}
+
+--- white_reference: white_2026-08-01_device_1_channel_1.csv (31 columns) ---
+Columns: ['sample_id', 'sample_name', 'variant', 'status', 'submitted_by', 'sub_sample_number', 'brix_value', 'sub_sample_notes', 'row_number', 'reading_id', 'received_at', 'channel_id', 'device_id', 'A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'R', 'I', 'S', 'J', 'T', 'U', 'V', 'W', 'K', 'L']
+  Row 1: {'sample_id': 'kp-0003', 'sample_name': 'Dark', 'variant': 'Dark', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 2, 'brix_value': 0, 'sub_sample_notes': 'White ref', 'row_number': 1, 'reading_id': 841, 'received_at': '2026-08-01T14:55:49+05:30', 'channel_id': 1, 'device_id': 1, 'A': 5459.804, 'B': 5862.167, 'C': 10011.21, 'D': 4989.083, 'E': 4233.436, 'F': 4953.152, 'G': 1290.018, 'H': 1239.772, 'R': 5647.124, 'I': 675.4121, 'S': 1408.068, 'J': 225.0843, 'T': 398.4154, 'U': 302.6963, 'V': 919.46, 'W': 1539.136, 'K': 630.9133, 'L': 337.1609}
+  Row 2: {'sample_id': 'kp-0003', 'sample_name': 'Dark', 'variant': 'Dark', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 2, 'brix_value': 0, 'sub_sample_notes': 'White ref', 'row_number': 2, 'reading_id': 842, 'received_at': '2026-08-01T14:55:49+05:30', 'channel_id': 1, 'device_id': 1, 'A': 5463.796, 'B': 5866.039, 'C': 10012.13, 'D': 4992.659, 'E': 4228.833, 'F': 4947.532, 'G': 1288.069, 'H': 1238.324, 'R': 5641.377, 'I': 674.5798, 'S': 1408.068, 'J': 225.0843, 'T': 397.6679, 'U': 302.6963, 'V': 911.7836, 'W': 1529.298, 'K': 629.043, 'L': 338.1242}
+  Row 3: {'sample_id': 'kp-0003', 'sample_name': 'Dark', 'variant': 'Dark', 'status': 'submitted', 'submitted_by': 'Kp', 'sub_sample_number': 2, 'brix_value': 0, 'sub_sample_notes': 'White ref', 'row_number': 3, 'reading_id': 843, 'received_at': '2026-08-01T14:55:49+05:30', 'channel_id': 1, 'device_id': 1, 'A': 5462.199, 'B': 5864.104, 'C': 10007.52, 'D': 4994.447, 'E': 4223.462, 'F': 4942.615, 'G': 1286.608, 'H': 1236.876, 'R': 5636.779, 'I': 673.7475, 'S': 1407.067, 'J': 224.7073, 'T': 397.6679, 'U': 302.6963, 'V': 908.3719, 'W': 1523.832, 'K': 628.4196, 'L': 338.1242}

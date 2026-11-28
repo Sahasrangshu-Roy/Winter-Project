@@ -1,0 +1,14 @@
+fruit_type,variety_original,variety_harmonised,mapping_notes
+Guava,White guava,White guava,Canonical label
+Guava,White_guava,White guava,Underscore variant
+Guava,White,White guava,Shortened label in CSV variant column
+Guava,Red guava,Red guava,Canonical label
+Guava,Red_guava,Red guava,Underscore variant
+Guava,Thai guava,Thai guava,Canonical label
+Guava,Thai_guava,Thai guava,Underscore variant
+Guava,Thailand,Thai guava,Country-only label mapped to Thai guava
+Guava,Thailand guava,Thai guava,Full country+fruit label mapped to Thai guava
+Guava,Indian,Indian,Small group (1 physical fruit / 2 subsamples) - kept distinct pending confirmation
+Mango,Totapuri,Totapuri,Canonical label
+Mango,Totapuri-3,Totapuri,Lot/batch suffix stripped to Totapuri
+Mango,Neelam,Neelam,Canonical label
