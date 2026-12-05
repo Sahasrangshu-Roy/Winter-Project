@@ -1,0 +1,8 @@
+fruit_type,variety_harmonised,original_labels,n_subsamples,n_fruits,mean,sd,min,median,max
+Guava,Indian,Indian,2,1,6.25,0.354,6.0,6.25,6.5
+Guava,Thai guava,Thai guava; Thailand; Thailand guava,11,4,8.091,0.932,6.9,7.6,9.3
+Guava,Red guava,Red guava,136,67,9.482,1.224,7.1,9.4,12.1
+Guava,White guava,White; White guava,177,88,12.476,1.824,5.5,12.7,16.7
+Mango,Totapuri,Totapuri; Totapuri-3,62,26,16.713,2.26,10.9,16.65,21.46
+Mango,Neelam,Neelam,54,27,25.688,2.802,18.39,26.16,30.1
+All,Overall,-,442,213,13.626,5.427,5.5,12.1,30.1

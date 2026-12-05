@@ -1,0 +1,4 @@
+group,n_subsamples,n_matched,n_unmatched,min_h,median_h,p95_h,max_h,median_days,max_days
+Overall,442,440,2,0.05,381.11,457.25,457.86,15.88,19.08
+Guava,326,324,2,0.14,397.09,457.47,457.86,16.55,19.08
+Mango,116,116,0,0.05,0.72,2.36,3.63,0.03,0.15

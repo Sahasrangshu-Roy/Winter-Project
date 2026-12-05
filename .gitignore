@@ -1,0 +1,22 @@
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Runtime logs
+*.log
+
+# Raw read-only datasets
+organized_fruit_csvs/
+**/data/raw/*.csv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
