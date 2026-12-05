@@ -1,0 +1,443 @@
+sample_row_id,fruit_group_id,fruit_type,variety_harmonised,variety_original,brix_value,white_od_complete,outer_fold
+Guava__fruit_0001__subsample_01,Guava_fruit_0001,Guava,Thai guava,Thai guava,9.3,True,3
+Guava__fruit_0001__subsample_02,Guava_fruit_0001,Guava,Thai guava,Thai guava,8.4,True,3
+Guava__fruit_0001__subsample_03,Guava_fruit_0001,Guava,Thai guava,Thai guava,9.0,True,3
+Guava__fruit_0002__subsample_01,Guava_fruit_0002,Guava,Thai guava,Thailand,6.9,True,4
+Guava__fruit_0002__subsample_02,Guava_fruit_0002,Guava,Thai guava,Thailand,7.5,True,4
+Guava__fruit_0002__subsample_03,Guava_fruit_0002,Guava,Thai guava,Thailand,7.6,True,4
+Guava__fruit_0003__subsample_01,Guava_fruit_0003,Guava,Red guava,Red guava,8.3,True,1
+Guava__fruit_0003__subsample_02,Guava_fruit_0003,Guava,Red guava,Red guava,8.4,True,1
+Guava__fruit_0004__subsample_01,Guava_fruit_0004,Guava,Red guava,Red guava,8.0,True,4
+Guava__fruit_0004__subsample_02,Guava_fruit_0004,Guava,Red guava,Red guava,8.0,True,4
+Guava__fruit_0005__subsample_01,Guava_fruit_0005,Guava,Red guava,Red guava,9.3,True,1
+Guava__fruit_0005__subsample_02,Guava_fruit_0005,Guava,Red guava,Red guava,9.9,True,1
+Guava__fruit_0006__subsample_01,Guava_fruit_0006,Guava,White guava,White guava,10.1,True,1
+Guava__fruit_0006__subsample_02,Guava_fruit_0006,Guava,White guava,White guava,11.4,True,1
+Guava__fruit_0006__subsample_03,Guava_fruit_0006,Guava,White guava,White guava,10.1,True,1
+Guava__fruit_0007__subsample_01,Guava_fruit_0007,Guava,White guava,White guava,11.4,True,4
+Guava__fruit_0007__subsample_02,Guava_fruit_0007,Guava,White guava,White guava,10.9,True,4
+Guava__fruit_0008__subsample_01,Guava_fruit_0008,Guava,White guava,White guava,10.5,True,0
+Guava__fruit_0008__subsample_02,Guava_fruit_0008,Guava,White guava,White guava,10.3,True,0
+Guava__fruit_0009__subsample_01,Guava_fruit_0009,Guava,Red guava,Red guava,12.0,True,4
+Guava__fruit_0009__subsample_02,Guava_fruit_0009,Guava,Red guava,Red guava,11.5,True,4
+Guava__fruit_0010__subsample_01,Guava_fruit_0010,Guava,Red guava,Red guava,9.8,True,1
+Guava__fruit_0010__subsample_02,Guava_fruit_0010,Guava,Red guava,Red guava,9.5,True,1
+Guava__fruit_0011__subsample_01,Guava_fruit_0011,Guava,Red guava,Red guava,9.5,True,4
+Guava__fruit_0011__subsample_02,Guava_fruit_0011,Guava,Red guava,Red guava,10.2,True,4
+Guava__fruit_0012__subsample_01,Guava_fruit_0012,Guava,Red guava,Red guava,7.6,True,2
+Guava__fruit_0012__subsample_02,Guava_fruit_0012,Guava,Red guava,Red guava,7.1,True,2
+Guava__fruit_0012__subsample_03,Guava_fruit_0012,Guava,Red guava,Red guava,7.2,True,2
+Guava__fruit_0013__subsample_01,Guava_fruit_0013,Guava,Red guava,Red guava,8.4,True,3
+Guava__fruit_0013__subsample_02,Guava_fruit_0013,Guava,Red guava,Red guava,8.5,True,3
+Guava__fruit_0014__subsample_01,Guava_fruit_0014,Guava,White guava,White guava,13.2,True,4
+Guava__fruit_0014__subsample_02,Guava_fruit_0014,Guava,White guava,White guava,12.8,True,4
+Guava__fruit_0015__subsample_01,Guava_fruit_0015,Guava,White guava,White guava,11.9,True,3
+Guava__fruit_0015__subsample_02,Guava_fruit_0015,Guava,White guava,White guava,12.2,True,3
+Guava__fruit_0016__subsample_01,Guava_fruit_0016,Guava,White guava,White guava,12.7,True,0
+Guava__fruit_0016__subsample_02,Guava_fruit_0016,Guava,White guava,White guava,11.5,True,0
+Guava__fruit_0017__subsample_01,Guava_fruit_0017,Guava,White guava,White guava,12.7,True,2
+Guava__fruit_0017__subsample_02,Guava_fruit_0017,Guava,White guava,White guava,13.0,True,2
+Guava__fruit_0018__subsample_01,Guava_fruit_0018,Guava,White guava,White guava,13.1,True,3
+Guava__fruit_0018__subsample_02,Guava_fruit_0018,Guava,White guava,White guava,12.8,True,3
+Guava__fruit_0019__subsample_01,Guava_fruit_0019,Guava,White guava,White guava,11.9,True,1
+Guava__fruit_0019__subsample_02,Guava_fruit_0019,Guava,White guava,White guava,12.6,True,1
+Guava__fruit_0020__subsample_01,Guava_fruit_0020,Guava,White guava,White guava,11.7,True,1
+Guava__fruit_0020__subsample_02,Guava_fruit_0020,Guava,White guava,White guava,11.4,True,1
+Guava__fruit_0021__subsample_01,Guava_fruit_0021,Guava,White guava,White guava,13.4,True,1
+Guava__fruit_0021__subsample_02,Guava_fruit_0021,Guava,White guava,White guava,13.1,True,1
+Guava__fruit_0022__subsample_01,Guava_fruit_0022,Guava,White guava,White guava,11.4,True,4
+Guava__fruit_0022__subsample_02,Guava_fruit_0022,Guava,White guava,White guava,11.7,True,4
+Guava__fruit_0023__subsample_01,Guava_fruit_0023,Guava,White guava,White guava,10.3,True,3
+Guava__fruit_0023__subsample_02,Guava_fruit_0023,Guava,White guava,White guava,10.3,True,3
+Guava__fruit_0024__subsample_01,Guava_fruit_0024,Guava,White guava,White guava,12.0,True,2
+Guava__fruit_0024__subsample_02,Guava_fruit_0024,Guava,White guava,White guava,12.3,True,2
+Guava__fruit_0025__subsample_01,Guava_fruit_0025,Guava,White guava,White guava,13.6,True,2
+Guava__fruit_0025__subsample_02,Guava_fruit_0025,Guava,White guava,White guava,14.4,True,2
+Guava__fruit_0026__subsample_01,Guava_fruit_0026,Guava,White guava,White guava,12.6,True,4
+Guava__fruit_0026__subsample_02,Guava_fruit_0026,Guava,White guava,White guava,11.5,True,4
+Guava__fruit_0027__subsample_01,Guava_fruit_0027,Guava,Red guava,Red guava,9.0,True,4
+Guava__fruit_0027__subsample_02,Guava_fruit_0027,Guava,Red guava,Red guava,8.1,True,4
+Guava__fruit_0028__subsample_01,Guava_fruit_0028,Guava,Red guava,Red guava,9.0,True,3
+Guava__fruit_0028__subsample_02,Guava_fruit_0028,Guava,Red guava,Red guava,8.8,True,3
+Guava__fruit_0029__subsample_01,Guava_fruit_0029,Guava,Red guava,Red guava,11.2,True,4
+Guava__fruit_0029__subsample_02,Guava_fruit_0029,Guava,Red guava,Red guava,11.0,True,4
+Guava__fruit_0030__subsample_01,Guava_fruit_0030,Guava,Red guava,Red guava,9.2,True,4
+Guava__fruit_0030__subsample_02,Guava_fruit_0030,Guava,Red guava,Red guava,8.4,True,4
+Guava__fruit_0031__subsample_01,Guava_fruit_0031,Guava,Red guava,Red guava,9.6,True,0
+Guava__fruit_0031__subsample_02,Guava_fruit_0031,Guava,Red guava,Red guava,10.3,True,0
+Guava__fruit_0032__subsample_01,Guava_fruit_0032,Guava,Red guava,Red guava,10.8,True,1
+Guava__fruit_0032__subsample_02,Guava_fruit_0032,Guava,Red guava,Red guava,10.4,True,1
+Guava__fruit_0033__subsample_01,Guava_fruit_0033,Guava,Red guava,Red guava,11.1,True,3
+Guava__fruit_0033__subsample_02,Guava_fruit_0033,Guava,Red guava,Red guava,9.4,True,3
+Guava__fruit_0034__subsample_01,Guava_fruit_0034,Guava,Red guava,Red guava,8.1,True,4
+Guava__fruit_0034__subsample_02,Guava_fruit_0034,Guava,Red guava,Red guava,8.5,True,4
+Guava__fruit_0035__subsample_01,Guava_fruit_0035,Guava,White guava,White guava,6.0,True,3
+Guava__fruit_0035__subsample_02,Guava_fruit_0035,Guava,White guava,White guava,5.5,True,3
+Guava__fruit_0036__subsample_01,Guava_fruit_0036,Guava,White guava,White guava,11.0,True,4
+Guava__fruit_0036__subsample_02,Guava_fruit_0036,Guava,White guava,White guava,9.2,True,4
+Guava__fruit_0037__subsample_01,Guava_fruit_0037,Guava,Red guava,Red guava,11.3,True,0
+Guava__fruit_0037__subsample_02,Guava_fruit_0037,Guava,Red guava,Red guava,11.5,True,0
+Guava__fruit_0038__subsample_01,Guava_fruit_0038,Guava,White guava,White guava,13.4,True,2
+Guava__fruit_0038__subsample_02,Guava_fruit_0038,Guava,White guava,White guava,13.8,True,2
+Guava__fruit_0039__subsample_01,Guava_fruit_0039,Guava,White guava,White guava,14.3,True,1
+Guava__fruit_0039__subsample_02,Guava_fruit_0039,Guava,White guava,White guava,12.7,True,1
+Guava__fruit_0040__subsample_01,Guava_fruit_0040,Guava,Red guava,Red guava,7.3,True,1
+Guava__fruit_0040__subsample_02,Guava_fruit_0040,Guava,Red guava,Red guava,12.1,True,1
+Guava__fruit_0041__subsample_01,Guava_fruit_0041,Guava,Red guava,Red guava,9.1,True,3
+Guava__fruit_0041__subsample_02,Guava_fruit_0041,Guava,Red guava,Red guava,10.2,True,3
+Guava__fruit_0042__subsample_01,Guava_fruit_0042,Guava,Red guava,Red guava,10.4,True,3
+Guava__fruit_0042__subsample_02,Guava_fruit_0042,Guava,Red guava,Red guava,10.8,True,3
+Guava__fruit_0043__subsample_01,Guava_fruit_0043,Guava,Red guava,Red guava,9.2,True,2
+Guava__fruit_0043__subsample_02,Guava_fruit_0043,Guava,Red guava,Red guava,9.3,True,2
+Guava__fruit_0044__subsample_01,Guava_fruit_0044,Guava,Red guava,Red guava,9.1,True,0
+Guava__fruit_0044__subsample_02,Guava_fruit_0044,Guava,Red guava,Red guava,8.6,True,0
+Guava__fruit_0045__subsample_01,Guava_fruit_0045,Guava,Red guava,Red guava,11.0,True,2
+Guava__fruit_0045__subsample_02,Guava_fruit_0045,Guava,Red guava,Red guava,10.9,True,2
+Guava__fruit_0046__subsample_01,Guava_fruit_0046,Guava,Red guava,Red guava,10.7,True,1
+Guava__fruit_0046__subsample_02,Guava_fruit_0046,Guava,Red guava,Red guava,10.1,True,1
+Guava__fruit_0047__subsample_01,Guava_fruit_0047,Guava,Red guava,Red guava,9.4,True,3
+Guava__fruit_0047__subsample_02,Guava_fruit_0047,Guava,Red guava,Red guava,9.2,True,3
+Guava__fruit_0048__subsample_01,Guava_fruit_0048,Guava,Red guava,Red guava,10.5,True,4
+Guava__fruit_0048__subsample_02,Guava_fruit_0048,Guava,Red guava,Red guava,10.6,True,4
+Guava__fruit_0049__subsample_01,Guava_fruit_0049,Guava,Red guava,Red guava,9.1,True,0
+Guava__fruit_0049__subsample_02,Guava_fruit_0049,Guava,Red guava,Red guava,8.9,True,0
+Guava__fruit_0050__subsample_01,Guava_fruit_0050,Guava,White guava,White guava,12.5,True,4
+Guava__fruit_0050__subsample_02,Guava_fruit_0050,Guava,White guava,White guava,12.1,True,4
+Guava__fruit_0051__subsample_01,Guava_fruit_0051,Guava,White guava,White guava,12.0,True,0
+Guava__fruit_0051__subsample_02,Guava_fruit_0051,Guava,White guava,White guava,12.8,True,0
+Guava__fruit_0052__subsample_01,Guava_fruit_0052,Guava,White guava,White guava,13.2,True,3
+Guava__fruit_0052__subsample_02,Guava_fruit_0052,Guava,White guava,White guava,13.7,True,3
+Guava__fruit_0053__subsample_01,Guava_fruit_0053,Guava,White guava,White guava,14.6,True,0
+Guava__fruit_0053__subsample_02,Guava_fruit_0053,Guava,White guava,White guava,16.4,True,0
+Guava__fruit_0054__subsample_01,Guava_fruit_0054,Guava,White guava,White guava,13.2,True,1
+Guava__fruit_0054__subsample_02,Guava_fruit_0054,Guava,White guava,White guava,12.8,True,1
+Guava__fruit_0055__subsample_01,Guava_fruit_0055,Guava,White guava,White guava,14.3,True,1
+Guava__fruit_0055__subsample_02,Guava_fruit_0055,Guava,White guava,White guava,13.2,True,1
+Guava__fruit_0056__subsample_01,Guava_fruit_0056,Guava,White guava,White guava,11.3,True,3
+Guava__fruit_0056__subsample_02,Guava_fruit_0056,Guava,White guava,White guava,11.2,True,3
+Guava__fruit_0057__subsample_01,Guava_fruit_0057,Guava,White guava,White guava,12.2,True,3
+Guava__fruit_0057__subsample_02,Guava_fruit_0057,Guava,White guava,White guava,14.1,True,3
+Guava__fruit_0058__subsample_01,Guava_fruit_0058,Guava,White guava,White guava,14.1,True,1
+Guava__fruit_0058__subsample_02,Guava_fruit_0058,Guava,White guava,White guava,14.0,True,1
+Guava__fruit_0059__subsample_01,Guava_fruit_0059,Guava,White guava,White guava,15.6,True,3
+Guava__fruit_0059__subsample_02,Guava_fruit_0059,Guava,White guava,White guava,15.5,True,3
+Guava__fruit_0060__subsample_01,Guava_fruit_0060,Guava,White guava,White guava,12.0,True,2
+Guava__fruit_0060__subsample_02,Guava_fruit_0060,Guava,White guava,White guava,12.1,True,2
+Guava__fruit_0061__subsample_01,Guava_fruit_0061,Guava,White guava,White guava,14.3,True,3
+Guava__fruit_0061__subsample_02,Guava_fruit_0061,Guava,White guava,White guava,14.4,True,3
+Guava__fruit_0062__subsample_01,Guava_fruit_0062,Guava,White guava,White guava,14.3,True,2
+Guava__fruit_0062__subsample_02,Guava_fruit_0062,Guava,White guava,White guava,14.2,True,2
+Guava__fruit_0063__subsample_01,Guava_fruit_0063,Guava,White guava,White guava,10.8,True,1
+Guava__fruit_0063__subsample_02,Guava_fruit_0063,Guava,White guava,White guava,11.4,True,1
+Guava__fruit_0064__subsample_01,Guava_fruit_0064,Guava,White guava,White guava,13.9,True,4
+Guava__fruit_0064__subsample_02,Guava_fruit_0064,Guava,White guava,White guava,14.2,True,4
+Guava__fruit_0065__subsample_01,Guava_fruit_0065,Guava,White guava,White guava,13.3,True,1
+Guava__fruit_0065__subsample_02,Guava_fruit_0065,Guava,White guava,White guava,12.3,True,1
+Guava__fruit_0066__subsample_01,Guava_fruit_0066,Guava,White guava,White guava,10.0,True,1
+Guava__fruit_0066__subsample_02,Guava_fruit_0066,Guava,White guava,White guava,9.7,True,1
+Guava__fruit_0067__subsample_01,Guava_fruit_0067,Guava,White guava,White guava,16.7,True,3
+Guava__fruit_0067__subsample_02,Guava_fruit_0067,Guava,White guava,White guava,15.8,True,3
+Guava__fruit_0068__subsample_01,Guava_fruit_0068,Guava,White guava,White guava,9.2,True,4
+Guava__fruit_0068__subsample_02,Guava_fruit_0068,Guava,White guava,White guava,10.3,True,4
+Guava__fruit_0069__subsample_01,Guava_fruit_0069,Guava,White guava,White guava,14.6,True,3
+Guava__fruit_0069__subsample_02,Guava_fruit_0069,Guava,White guava,White guava,14.5,True,3
+Guava__fruit_0070__subsample_01,Guava_fruit_0070,Guava,White guava,White guava,13.9,True,4
+Guava__fruit_0070__subsample_02,Guava_fruit_0070,Guava,White guava,White guava,11.9,True,4
+Guava__fruit_0071__subsample_01,Guava_fruit_0071,Guava,White guava,White guava,10.3,True,0
+Guava__fruit_0071__subsample_02,Guava_fruit_0071,Guava,White guava,White guava,9.4,True,0
+Guava__fruit_0072__subsample_01,Guava_fruit_0072,Guava,White guava,White guava,10.4,True,4
+Guava__fruit_0072__subsample_02,Guava_fruit_0072,Guava,White guava,White guava,9.1,True,4
+Guava__fruit_0073__subsample_01,Guava_fruit_0073,Guava,White guava,White guava,12.4,True,0
+Guava__fruit_0073__subsample_02,Guava_fruit_0073,Guava,White guava,White guava,15.0,True,0
+Guava__fruit_0074__subsample_01,Guava_fruit_0074,Guava,White guava,White guava,14.0,True,0
+Guava__fruit_0074__subsample_02,Guava_fruit_0074,Guava,White guava,White guava,14.1,True,0
+Guava__fruit_0075__subsample_01,Guava_fruit_0075,Guava,White guava,White guava,14.5,True,3
+Guava__fruit_0075__subsample_02,Guava_fruit_0075,Guava,White guava,White guava,14.4,True,3
+Guava__fruit_0076__subsample_01,Guava_fruit_0076,Guava,White guava,White guava,11.1,True,2
+Guava__fruit_0076__subsample_02,Guava_fruit_0076,Guava,White guava,White guava,11.9,True,2
+Guava__fruit_0077__subsample_01,Guava_fruit_0077,Guava,White guava,White guava,13.0,True,1
+Guava__fruit_0077__subsample_02,Guava_fruit_0077,Guava,White guava,White guava,11.9,True,1
+Guava__fruit_0078__subsample_01,Guava_fruit_0078,Guava,White guava,White guava,13.6,True,0
+Guava__fruit_0078__subsample_02,Guava_fruit_0078,Guava,White guava,White guava,13.9,True,0
+Guava__fruit_0079__subsample_01,Guava_fruit_0079,Guava,White guava,White guava,13.3,True,2
+Guava__fruit_0079__subsample_02,Guava_fruit_0079,Guava,White guava,White guava,13.5,True,2
+Guava__fruit_0080__subsample_01,Guava_fruit_0080,Guava,White guava,White guava,14.5,True,4
+Guava__fruit_0080__subsample_02,Guava_fruit_0080,Guava,White guava,White guava,14.0,True,4
+Guava__fruit_0081__subsample_01,Guava_fruit_0081,Guava,White guava,White guava,14.4,True,2
+Guava__fruit_0081__subsample_02,Guava_fruit_0081,Guava,White guava,White guava,14.3,True,2
+Guava__fruit_0082__subsample_01,Guava_fruit_0082,Guava,White guava,White guava,12.1,True,3
+Guava__fruit_0082__subsample_02,Guava_fruit_0082,Guava,White guava,White guava,13.5,True,3
+Guava__fruit_0083__subsample_01,Guava_fruit_0083,Guava,White guava,White guava,13.7,True,2
+Guava__fruit_0083__subsample_02,Guava_fruit_0083,Guava,White guava,White guava,15.3,True,2
+Guava__fruit_0084__subsample_01,Guava_fruit_0084,Guava,White guava,White guava,14.2,True,1
+Guava__fruit_0084__subsample_02,Guava_fruit_0084,Guava,White guava,White guava,14.0,True,1
+Guava__fruit_0085__subsample_01,Guava_fruit_0085,Guava,White guava,White guava,10.3,True,0
+Guava__fruit_0085__subsample_02,Guava_fruit_0085,Guava,White guava,White guava,11.9,True,0
+Guava__fruit_0086__subsample_01,Guava_fruit_0086,Guava,White guava,White guava,11.8,True,1
+Guava__fruit_0086__subsample_02,Guava_fruit_0086,Guava,White guava,White guava,12.1,True,1
+Guava__fruit_0087__subsample_01,Guava_fruit_0087,Guava,White guava,White guava,10.2,True,3
+Guava__fruit_0087__subsample_02,Guava_fruit_0087,Guava,White guava,White guava,9.4,True,3
+Guava__fruit_0088__subsample_01,Guava_fruit_0088,Guava,Red guava,Red guava,9.3,True,0
+Guava__fruit_0088__subsample_02,Guava_fruit_0088,Guava,Red guava,Red guava,9.5,True,0
+Guava__fruit_0089__subsample_01,Guava_fruit_0089,Guava,Red guava,Red guava,8.8,True,2
+Guava__fruit_0089__subsample_02,Guava_fruit_0089,Guava,Red guava,Red guava,7.5,True,2
+Guava__fruit_0090__subsample_01,Guava_fruit_0090,Guava,Red guava,Red guava,9.6,True,3
+Guava__fruit_0090__subsample_02,Guava_fruit_0090,Guava,Red guava,Red guava,9.1,True,3
+Guava__fruit_0091__subsample_01,Guava_fruit_0091,Guava,Red guava,Red guava,8.5,True,4
+Guava__fruit_0091__subsample_02,Guava_fruit_0091,Guava,Red guava,Red guava,8.8,True,4
+Guava__fruit_0092__subsample_01,Guava_fruit_0092,Guava,Red guava,Red guava,10.2,True,0
+Guava__fruit_0092__subsample_02,Guava_fruit_0092,Guava,Red guava,Red guava,10.2,True,0
+Guava__fruit_0093__subsample_01,Guava_fruit_0093,Guava,Red guava,Red guava,7.4,True,1
+Guava__fruit_0093__subsample_02,Guava_fruit_0093,Guava,Red guava,Red guava,8.6,True,1
+Guava__fruit_0094__subsample_01,Guava_fruit_0094,Guava,Red guava,Red guava,9.6,True,1
+Guava__fruit_0094__subsample_02,Guava_fruit_0094,Guava,Red guava,Red guava,9.9,True,1
+Guava__fruit_0095__subsample_01,Guava_fruit_0095,Guava,Red guava,Red guava,7.4,True,2
+Guava__fruit_0095__subsample_02,Guava_fruit_0095,Guava,Red guava,Red guava,7.8,True,2
+Guava__fruit_0096__subsample_01,Guava_fruit_0096,Guava,Red guava,Red guava,9.8,True,0
+Guava__fruit_0096__subsample_02,Guava_fruit_0096,Guava,Red guava,Red guava,9.5,True,0
+Guava__fruit_0097__subsample_01,Guava_fruit_0097,Guava,Red guava,Red guava,7.7,True,2
+Guava__fruit_0097__subsample_02,Guava_fruit_0097,Guava,Red guava,Red guava,8.0,True,2
+Guava__fruit_0098__subsample_01,Guava_fruit_0098,Guava,Red guava,Red guava,10.1,True,3
+Guava__fruit_0098__subsample_02,Guava_fruit_0098,Guava,Red guava,Red guava,9.8,True,3
+Guava__fruit_0099__subsample_01,Guava_fruit_0099,Guava,Red guava,Red guava,10.3,True,3
+Guava__fruit_0099__subsample_02,Guava_fruit_0099,Guava,Red guava,Red guava,10.3,True,3
+Guava__fruit_0100__subsample_01,Guava_fruit_0100,Guava,Red guava,Red guava,11.0,True,2
+Guava__fruit_0100__subsample_02,Guava_fruit_0100,Guava,Red guava,Red guava,10.7,True,2
+Guava__fruit_0101__subsample_01,Guava_fruit_0101,Guava,Thai guava,Thailand,9.3,True,1
+Guava__fruit_0101__subsample_03,Guava_fruit_0101,Guava,Thai guava,Thailand,9.0,True,1
+Guava__fruit_0102__subsample_01,Guava_fruit_0102,Guava,Thai guava,Thailand guava,6.9,True,0
+Guava__fruit_0102__subsample_02,Guava_fruit_0102,Guava,Thai guava,Thailand guava,7.5,True,0
+Guava__fruit_0102__subsample_03,Guava_fruit_0102,Guava,Thai guava,Thailand guava,7.6,True,0
+Guava__fruit_0103__subsample_01,Guava_fruit_0103,Guava,Red guava,Red guava,8.3,True,3
+Guava__fruit_0103__subsample_02,Guava_fruit_0103,Guava,Red guava,Red guava,8.4,True,3
+Guava__fruit_0104__subsample_01,Guava_fruit_0104,Guava,Red guava,Red guava,8.0,True,4
+Guava__fruit_0104__subsample_02,Guava_fruit_0104,Guava,Red guava,Red guava,8.0,True,4
+Guava__fruit_0105__subsample_01,Guava_fruit_0105,Guava,Red guava,Red guava,9.3,True,2
+Guava__fruit_0105__subsample_02,Guava_fruit_0105,Guava,Red guava,Red guava,9.9,True,2
+Guava__fruit_0106__subsample_01,Guava_fruit_0106,Guava,White guava,White,10.1,True,4
+Guava__fruit_0106__subsample_02,Guava_fruit_0106,Guava,White guava,White,11.4,True,4
+Guava__fruit_0106__subsample_03,Guava_fruit_0106,Guava,White guava,White,10.1,True,4
+Guava__fruit_0107__subsample_01,Guava_fruit_0107,Guava,White guava,White,11.4,True,2
+Guava__fruit_0107__subsample_02,Guava_fruit_0107,Guava,White guava,White,10.9,True,2
+Guava__fruit_0108__subsample_01,Guava_fruit_0108,Guava,White guava,White,10.5,True,2
+Guava__fruit_0108__subsample_02,Guava_fruit_0108,Guava,White guava,White,10.3,True,2
+Guava__fruit_0109__subsample_01,Guava_fruit_0109,Guava,Red guava,Red guava,12.0,True,0
+Guava__fruit_0109__subsample_02,Guava_fruit_0109,Guava,Red guava,Red guava,11.5,True,0
+Guava__fruit_0110__subsample_01,Guava_fruit_0110,Guava,Red guava,Red guava,9.8,True,4
+Guava__fruit_0110__subsample_02,Guava_fruit_0110,Guava,Red guava,Red guava,9.5,True,4
+Guava__fruit_0111__subsample_01,Guava_fruit_0111,Guava,Red guava,Red guava,9.5,True,2
+Guava__fruit_0111__subsample_02,Guava_fruit_0111,Guava,Red guava,Red guava,10.2,True,2
+Guava__fruit_0112__subsample_01,Guava_fruit_0112,Guava,Red guava,Red guava,7.6,True,0
+Guava__fruit_0112__subsample_02,Guava_fruit_0112,Guava,Red guava,Red guava,7.1,True,0
+Guava__fruit_0112__subsample_03,Guava_fruit_0112,Guava,Red guava,Red guava,7.2,True,0
+Guava__fruit_0113__subsample_01,Guava_fruit_0113,Guava,Red guava,Red guava,8.4,True,0
+Guava__fruit_0113__subsample_02,Guava_fruit_0113,Guava,Red guava,Red guava,8.5,True,0
+Guava__fruit_0114__subsample_01,Guava_fruit_0114,Guava,White guava,White guava,13.2,True,0
+Guava__fruit_0114__subsample_02,Guava_fruit_0114,Guava,White guava,White guava,12.8,True,0
+Guava__fruit_0115__subsample_01,Guava_fruit_0115,Guava,White guava,White guava,11.9,True,4
+Guava__fruit_0115__subsample_02,Guava_fruit_0115,Guava,White guava,White guava,12.2,True,4
+Guava__fruit_0116__subsample_01,Guava_fruit_0116,Guava,White guava,White guava,12.7,True,1
+Guava__fruit_0116__subsample_02,Guava_fruit_0116,Guava,White guava,White guava,11.5,True,1
+Guava__fruit_0117__subsample_01,Guava_fruit_0117,Guava,White guava,White guava,12.7,True,2
+Guava__fruit_0117__subsample_02,Guava_fruit_0117,Guava,White guava,White guava,13.0,True,2
+Guava__fruit_0118__subsample_01,Guava_fruit_0118,Guava,White guava,White guava,13.1,True,2
+Guava__fruit_0118__subsample_02,Guava_fruit_0118,Guava,White guava,White guava,12.8,True,2
+Guava__fruit_0119__subsample_01,Guava_fruit_0119,Guava,White guava,White guava,11.9,True,4
+Guava__fruit_0119__subsample_02,Guava_fruit_0119,Guava,White guava,White guava,12.6,True,4
+Guava__fruit_0120__subsample_01,Guava_fruit_0120,Guava,White guava,White guava,11.7,True,0
+Guava__fruit_0120__subsample_02,Guava_fruit_0120,Guava,White guava,White guava,11.4,True,0
+Guava__fruit_0121__subsample_01,Guava_fruit_0121,Guava,White guava,White guava,13.4,True,0
+Guava__fruit_0121__subsample_02,Guava_fruit_0121,Guava,White guava,White guava,13.1,True,0
+Guava__fruit_0122__subsample_01,Guava_fruit_0122,Guava,White guava,White guava,11.4,True,0
+Guava__fruit_0122__subsample_02,Guava_fruit_0122,Guava,White guava,White guava,11.7,True,0
+Guava__fruit_0123__subsample_01,Guava_fruit_0123,Guava,White guava,White guava,10.3,True,3
+Guava__fruit_0123__subsample_02,Guava_fruit_0123,Guava,White guava,White guava,10.3,True,3
+Guava__fruit_0124__subsample_01,Guava_fruit_0124,Guava,White guava,White guava,12.0,True,4
+Guava__fruit_0124__subsample_02,Guava_fruit_0124,Guava,White guava,White guava,12.3,True,4
+Guava__fruit_0125__subsample_01,Guava_fruit_0125,Guava,White guava,White guava,13.6,True,3
+Guava__fruit_0125__subsample_02,Guava_fruit_0125,Guava,White guava,White guava,14.4,True,3
+Guava__fruit_0126__subsample_01,Guava_fruit_0126,Guava,White guava,White guava,12.6,True,2
+Guava__fruit_0126__subsample_02,Guava_fruit_0126,Guava,White guava,White guava,11.5,True,2
+Guava__fruit_0127__subsample_01,Guava_fruit_0127,Guava,Red guava,Red guava,9.0,True,1
+Guava__fruit_0127__subsample_02,Guava_fruit_0127,Guava,Red guava,Red guava,8.1,True,1
+Guava__fruit_0128__subsample_01,Guava_fruit_0128,Guava,Red guava,Red guava,9.0,True,2
+Guava__fruit_0128__subsample_02,Guava_fruit_0128,Guava,Red guava,Red guava,8.1,True,2
+Guava__fruit_0129__subsample_01,Guava_fruit_0129,Guava,Red guava,Red guava,11.2,True,1
+Guava__fruit_0129__subsample_02,Guava_fruit_0129,Guava,Red guava,Red guava,11.0,True,1
+Guava__fruit_0130__subsample_01,Guava_fruit_0130,Guava,Red guava,Red guava,9.2,True,1
+Guava__fruit_0130__subsample_02,Guava_fruit_0130,Guava,Red guava,Red guava,8.4,True,1
+Guava__fruit_0131__subsample_01,Guava_fruit_0131,Guava,Red guava,Red guava,9.6,True,3
+Guava__fruit_0131__subsample_02,Guava_fruit_0131,Guava,Red guava,Red guava,10.3,True,3
+Guava__fruit_0132__subsample_01,Guava_fruit_0132,Guava,Red guava,Red guava,10.8,True,1
+Guava__fruit_0132__subsample_02,Guava_fruit_0132,Guava,Red guava,Red guava,10.4,True,1
+Guava__fruit_0133__subsample_01,Guava_fruit_0133,Guava,Red guava,Red guava,11.1,True,2
+Guava__fruit_0133__subsample_02,Guava_fruit_0133,Guava,Red guava,Red guava,9.4,True,2
+Guava__fruit_0134__subsample_01,Guava_fruit_0134,Guava,Red guava,Red guava,8.1,True,3
+Guava__fruit_0134__subsample_02,Guava_fruit_0134,Guava,Red guava,Red guava,8.5,True,3
+Guava__fruit_0135__subsample_02,Guava_fruit_0135,Guava,White guava,White guava,5.5,True,0
+Guava__fruit_0136__subsample_01,Guava_fruit_0136,Guava,White guava,White guava,11.0,True,2
+Guava__fruit_0136__subsample_02,Guava_fruit_0136,Guava,White guava,White guava,9.2,True,2
+Guava__fruit_0137__subsample_01,Guava_fruit_0137,Guava,Red guava,Red guava,11.3,True,3
+Guava__fruit_0137__subsample_02,Guava_fruit_0137,Guava,Red guava,Red guava,11.5,True,3
+Guava__fruit_0138__subsample_01,Guava_fruit_0138,Guava,White guava,White guava,13.4,True,0
+Guava__fruit_0138__subsample_02,Guava_fruit_0138,Guava,White guava,White guava,13.8,True,0
+Guava__fruit_0139__subsample_01,Guava_fruit_0139,Guava,White guava,White guava,14.3,True,0
+Guava__fruit_0139__subsample_02,Guava_fruit_0139,Guava,White guava,White guava,12.7,True,0
+Guava__fruit_0140__subsample_01,Guava_fruit_0140,Guava,Red guava,Red guava,7.3,True,0
+Guava__fruit_0140__subsample_02,Guava_fruit_0140,Guava,Red guava,Red guava,12.1,True,0
+Guava__fruit_0141__subsample_01,Guava_fruit_0141,Guava,Red guava,Red guava,9.1,True,1
+Guava__fruit_0141__subsample_02,Guava_fruit_0141,Guava,Red guava,Red guava,10.2,True,1
+Guava__fruit_0142__subsample_01,Guava_fruit_0142,Guava,Red guava,Red guava,10.4,True,3
+Guava__fruit_0142__subsample_02,Guava_fruit_0142,Guava,Red guava,Red guava,10.8,True,3
+Guava__fruit_0143__subsample_01,Guava_fruit_0143,Guava,Red guava,Red guava,9.2,True,2
+Guava__fruit_0143__subsample_02,Guava_fruit_0143,Guava,Red guava,Red guava,9.3,True,2
+Guava__fruit_0144__subsample_01,Guava_fruit_0144,Guava,Red guava,Red guava,9.1,True,2
+Guava__fruit_0144__subsample_02,Guava_fruit_0144,Guava,Red guava,Red guava,8.6,True,2
+Guava__fruit_0145__subsample_01,Guava_fruit_0145,Guava,Red guava,Red guava,11.0,True,4
+Guava__fruit_0145__subsample_02,Guava_fruit_0145,Guava,Red guava,Red guava,10.9,True,4
+Guava__fruit_0146__subsample_01,Guava_fruit_0146,Guava,Red guava,Red guava,10.7,True,0
+Guava__fruit_0146__subsample_02,Guava_fruit_0146,Guava,Red guava,Red guava,10.1,True,0
+Guava__fruit_0147__subsample_01,Guava_fruit_0147,Guava,Red guava,Red guava,9.4,True,0
+Guava__fruit_0147__subsample_02,Guava_fruit_0147,Guava,Red guava,Red guava,9.2,True,0
+Guava__fruit_0148__subsample_01,Guava_fruit_0148,Guava,Red guava,Red guava,10.5,True,1
+Guava__fruit_0148__subsample_02,Guava_fruit_0148,Guava,Red guava,Red guava,10.6,True,1
+Guava__fruit_0149__subsample_01,Guava_fruit_0149,Guava,Red guava,Red guava,9.1,True,4
+Guava__fruit_0149__subsample_02,Guava_fruit_0149,Guava,Red guava,Red guava,8.9,True,4
+Guava__fruit_0150__subsample_01,Guava_fruit_0150,Guava,White guava,White guava,12.5,True,4
+Guava__fruit_0150__subsample_02,Guava_fruit_0150,Guava,White guava,White guava,12.1,True,4
+Guava__fruit_0151__subsample_01,Guava_fruit_0151,Guava,White guava,White guava,12.0,True,4
+Guava__fruit_0151__subsample_02,Guava_fruit_0151,Guava,White guava,White guava,12.8,True,4
+Guava__fruit_0152__subsample_01,Guava_fruit_0152,Guava,White guava,White guava,13.2,True,1
+Guava__fruit_0152__subsample_02,Guava_fruit_0152,Guava,White guava,White guava,13.7,True,1
+Guava__fruit_0153__subsample_01,Guava_fruit_0153,Guava,White guava,White guava,14.6,True,2
+Guava__fruit_0153__subsample_02,Guava_fruit_0153,Guava,White guava,White guava,16.4,True,2
+Guava__fruit_0154__subsample_01,Guava_fruit_0154,Guava,White guava,White guava,13.2,True,0
+Guava__fruit_0154__subsample_02,Guava_fruit_0154,Guava,White guava,White guava,12.8,True,0
+Guava__fruit_0155__subsample_01,Guava_fruit_0155,Guava,White guava,White guava,14.3,True,2
+Guava__fruit_0155__subsample_02,Guava_fruit_0155,Guava,White guava,White guava,13.2,True,2
+Guava__fruit_0156__subsample_01,Guava_fruit_0156,Guava,White guava,White guava,11.3,True,3
+Guava__fruit_0156__subsample_02,Guava_fruit_0156,Guava,White guava,White guava,11.2,True,3
+Guava__fruit_0157__subsample_01,Guava_fruit_0157,Guava,White guava,White guava,12.2,True,0
+Guava__fruit_0157__subsample_02,Guava_fruit_0157,Guava,White guava,White guava,14.1,True,0
+Guava__fruit_0158__subsample_01,Guava_fruit_0158,Guava,White guava,White guava,14.1,True,3
+Guava__fruit_0158__subsample_02,Guava_fruit_0158,Guava,White guava,White guava,14.0,True,3
+Guava__fruit_0159__subsample_01,Guava_fruit_0159,Guava,White guava,White guava,15.6,True,1
+Guava__fruit_0159__subsample_02,Guava_fruit_0159,Guava,White guava,White guava,15.5,True,1
+Guava__fruit_0160__subsample_01,Guava_fruit_0160,Guava,Indian,Indian,6.0,False,2
+Guava__fruit_0160__subsample_02,Guava_fruit_0160,Guava,Indian,Indian,6.5,False,2
+Mango__fruit_0001__subsample_01,Mango_fruit_0001,Mango,Neelam,Neelam,23.25,True,3
+Mango__fruit_0001__subsample_02,Mango_fruit_0001,Mango,Neelam,Neelam,22.3,True,3
+Mango__fruit_0002__subsample_01,Mango_fruit_0002,Mango,Neelam,Neelam,18.39,True,0
+Mango__fruit_0002__subsample_02,Mango_fruit_0002,Mango,Neelam,Neelam,27.9,True,0
+Mango__fruit_0003__subsample_01,Mango_fruit_0003,Mango,Neelam,Neelam,26.88,True,4
+Mango__fruit_0003__subsample_02,Mango_fruit_0003,Mango,Neelam,Neelam,26.91,True,4
+Mango__fruit_0004__subsample_01,Mango_fruit_0004,Mango,Totapuri,Totapuri,17.13,True,0
+Mango__fruit_0004__subsample_02,Mango_fruit_0004,Mango,Totapuri,Totapuri,15.56,True,0
+Mango__fruit_0005__subsample_01,Mango_fruit_0005,Mango,Totapuri,Totapuri,19.19,True,3
+Mango__fruit_0005__subsample_02,Mango_fruit_0005,Mango,Totapuri,Totapuri,18.95,True,3
+Mango__fruit_0006__subsample_01,Mango_fruit_0006,Mango,Totapuri,Totapuri,20.52,True,1
+Mango__fruit_0006__subsample_02,Mango_fruit_0006,Mango,Totapuri,Totapuri,21.46,True,1
+Mango__fruit_0007__subsample_01,Mango_fruit_0007,Mango,Totapuri,Totapuri,18.6,True,3
+Mango__fruit_0007__subsample_02,Mango_fruit_0007,Mango,Totapuri,Totapuri,18.8,True,3
+Mango__fruit_0008__subsample_01,Mango_fruit_0008,Mango,Totapuri,Totapuri,16.6,True,1
+Mango__fruit_0008__subsample_02,Mango_fruit_0008,Mango,Totapuri,Totapuri,16.7,True,1
+Mango__fruit_0009__subsample_01,Mango_fruit_0009,Mango,Totapuri,Totapuri,17.8,True,4
+Mango__fruit_0009__subsample_02,Mango_fruit_0009,Mango,Totapuri,Totapuri,18.3,True,4
+Mango__fruit_0010__subsample_01,Mango_fruit_0010,Mango,Totapuri,Totapuri,16.5,True,1
+Mango__fruit_0010__subsample_02,Mango_fruit_0010,Mango,Totapuri,Totapuri,15.1,True,1
+Mango__fruit_0011__subsample_01,Mango_fruit_0011,Mango,Totapuri,Totapuri,20.1,True,2
+Mango__fruit_0011__subsample_02,Mango_fruit_0011,Mango,Totapuri,Totapuri,19.2,True,2
+Mango__fruit_0011__subsample_03,Mango_fruit_0011,Mango,Totapuri,Totapuri,18.7,True,2
+Mango__fruit_0012__subsample_01,Mango_fruit_0012,Mango,Totapuri,Totapuri,15.4,True,4
+Mango__fruit_0012__subsample_02,Mango_fruit_0012,Mango,Totapuri,Totapuri,14.8,True,4
+Mango__fruit_0013__subsample_01,Mango_fruit_0013,Mango,Totapuri,Totapuri,16.7,True,0
+Mango__fruit_0013__subsample_02,Mango_fruit_0013,Mango,Totapuri,Totapuri,16.5,True,0
+Mango__fruit_0014__subsample_01,Mango_fruit_0014,Mango,Totapuri,Totapuri,13.9,True,1
+Mango__fruit_0014__subsample_02,Mango_fruit_0014,Mango,Totapuri,Totapuri,14.9,True,1
+Mango__fruit_0015__subsample_01,Mango_fruit_0015,Mango,Totapuri,Totapuri,16.7,True,3
+Mango__fruit_0015__subsample_02,Mango_fruit_0015,Mango,Totapuri,Totapuri,13.6,True,3
+Mango__fruit_0015__subsample_03,Mango_fruit_0015,Mango,Totapuri,Totapuri,15.0,True,3
+Mango__fruit_0016__subsample_01,Mango_fruit_0016,Mango,Totapuri,Totapuri,18.2,True,0
+Mango__fruit_0016__subsample_02,Mango_fruit_0016,Mango,Totapuri,Totapuri,19.2,True,0
+Mango__fruit_0017__subsample_01,Mango_fruit_0017,Mango,Totapuri,Totapuri,15.3,True,3
+Mango__fruit_0017__subsample_02,Mango_fruit_0017,Mango,Totapuri,Totapuri,15.1,True,3
+Mango__fruit_0018__subsample_01,Mango_fruit_0018,Mango,Totapuri,Totapuri,14.5,True,2
+Mango__fruit_0018__subsample_02,Mango_fruit_0018,Mango,Totapuri,Totapuri,14.1,True,2
+Mango__fruit_0018__subsample_03,Mango_fruit_0018,Mango,Totapuri,Totapuri,13.4,True,2
+Mango__fruit_0019__subsample_01,Mango_fruit_0019,Mango,Totapuri,Totapuri,19.1,True,3
+Mango__fruit_0019__subsample_02,Mango_fruit_0019,Mango,Totapuri,Totapuri,19.7,True,3
+Mango__fruit_0019__subsample_03,Mango_fruit_0019,Mango,Totapuri,Totapuri,21.4,True,3
+Mango__fruit_0020__subsample_01,Mango_fruit_0020,Mango,Totapuri,Totapuri,16.5,True,4
+Mango__fruit_0020__subsample_02,Mango_fruit_0020,Mango,Totapuri,Totapuri,17.4,True,4
+Mango__fruit_0020__subsample_03,Mango_fruit_0020,Mango,Totapuri,Totapuri,15.7,True,4
+Mango__fruit_0021__subsample_01,Mango_fruit_0021,Mango,Totapuri,Totapuri,10.9,True,4
+Mango__fruit_0021__subsample_02,Mango_fruit_0021,Mango,Totapuri,Totapuri,12.8,True,4
+Mango__fruit_0022__subsample_01,Mango_fruit_0022,Mango,Totapuri,Totapuri,17.3,True,2
+Mango__fruit_0022__subsample_02,Mango_fruit_0022,Mango,Totapuri,Totapuri,17.7,True,2
+Mango__fruit_0023__subsample_01,Mango_fruit_0023,Mango,Totapuri,Totapuri,15.4,True,1
+Mango__fruit_0023__subsample_02,Mango_fruit_0023,Mango,Totapuri,Totapuri,17.3,True,1
+Mango__fruit_0023__subsample_03,Mango_fruit_0023,Mango,Totapuri,Totapuri,17.6,True,1
+Mango__fruit_0024__subsample_01,Mango_fruit_0024,Mango,Totapuri,Totapuri,14.6,True,1
+Mango__fruit_0024__subsample_02,Mango_fruit_0024,Mango,Totapuri,Totapuri,13.1,True,1
+Mango__fruit_0024__subsample_03,Mango_fruit_0024,Mango,Totapuri,Totapuri,13.0,True,1
+Mango__fruit_0025__subsample_01,Mango_fruit_0025,Mango,Totapuri,Totapuri,14.6,True,4
+Mango__fruit_0025__subsample_02,Mango_fruit_0025,Mango,Totapuri,Totapuri,14.7,True,4
+Mango__fruit_0025__subsample_03,Mango_fruit_0025,Mango,Totapuri,Totapuri,16.4,True,4
+Mango__fruit_0026__subsample_01,Mango_fruit_0026,Mango,Totapuri,Totapuri,16.5,True,0
+Mango__fruit_0026__subsample_02,Mango_fruit_0026,Mango,Totapuri,Totapuri,16.7,True,0
+Mango__fruit_0026__subsample_03,Mango_fruit_0026,Mango,Totapuri,Totapuri,15.4,True,0
+Mango__fruit_0027__subsample_01,Mango_fruit_0027,Mango,Neelam,Neelam,25.6,True,3
+Mango__fruit_0027__subsample_02,Mango_fruit_0027,Mango,Neelam,Neelam,24.5,True,3
+Mango__fruit_0028__subsample_01,Mango_fruit_0028,Mango,Neelam,Neelam,28.8,True,4
+Mango__fruit_0028__subsample_02,Mango_fruit_0028,Mango,Neelam,Neelam,29.7,True,4
+Mango__fruit_0029__subsample_01,Mango_fruit_0029,Mango,Neelam,Neelam,22.8,True,4
+Mango__fruit_0029__subsample_02,Mango_fruit_0029,Mango,Neelam,Neelam,23.4,True,4
+Mango__fruit_0030__subsample_01,Mango_fruit_0030,Mango,Neelam,Neelam,21.0,True,4
+Mango__fruit_0030__subsample_02,Mango_fruit_0030,Mango,Neelam,Neelam,19.9,True,4
+Mango__fruit_0031__subsample_01,Mango_fruit_0031,Mango,Neelam,Neelam,25.4,True,4
+Mango__fruit_0031__subsample_02,Mango_fruit_0031,Mango,Neelam,Neelam,26.7,True,4
+Mango__fruit_0032__subsample_01,Mango_fruit_0032,Mango,Neelam,Neelam,25.5,True,1
+Mango__fruit_0032__subsample_02,Mango_fruit_0032,Mango,Neelam,Neelam,24.6,True,1
+Mango__fruit_0033__subsample_01,Mango_fruit_0033,Mango,Neelam,Neelam,27.7,True,2
+Mango__fruit_0033__subsample_02,Mango_fruit_0033,Mango,Neelam,Neelam,27.3,True,2
+Mango__fruit_0034__subsample_01,Mango_fruit_0034,Mango,Neelam,Neelam,26.2,True,2
+Mango__fruit_0034__subsample_02,Mango_fruit_0034,Mango,Neelam,Neelam,22.8,True,2
+Mango__fruit_0035__subsample_01,Mango_fruit_0035,Mango,Neelam,Neelam,26.9,True,1
+Mango__fruit_0035__subsample_02,Mango_fruit_0035,Mango,Neelam,Neelam,27.7,True,1
+Mango__fruit_0036__subsample_01,Mango_fruit_0036,Mango,Neelam,Neelam,28.8,True,3
+Mango__fruit_0036__subsample_02,Mango_fruit_0036,Mango,Neelam,Neelam,29.1,True,3
+Mango__fruit_0037__subsample_01,Mango_fruit_0037,Mango,Neelam,Neelam,25.4,True,1
+Mango__fruit_0037__subsample_02,Mango_fruit_0037,Mango,Neelam,Neelam,26.6,True,1
+Mango__fruit_0038__subsample_01,Mango_fruit_0038,Mango,Neelam,Neelam,27.1,True,2
+Mango__fruit_0038__subsample_02,Mango_fruit_0038,Mango,Neelam,Neelam,26.5,True,2
+Mango__fruit_0039__subsample_01,Mango_fruit_0039,Mango,Neelam,Neelam,24.1,True,0
+Mango__fruit_0039__subsample_02,Mango_fruit_0039,Mango,Neelam,Neelam,22.1,True,0
+Mango__fruit_0040__subsample_01,Mango_fruit_0040,Mango,Neelam,Neelam,28.8,True,4
+Mango__fruit_0040__subsample_02,Mango_fruit_0040,Mango,Neelam,Neelam,29.8,True,4
+Mango__fruit_0041__subsample_01,Mango_fruit_0041,Mango,Neelam,Neelam,18.9,True,1
+Mango__fruit_0041__subsample_02,Mango_fruit_0041,Mango,Neelam,Neelam,18.8,True,1
+Mango__fruit_0042__subsample_01,Mango_fruit_0042,Mango,Neelam,Neelam,26.1,True,0
+Mango__fruit_0042__subsample_02,Mango_fruit_0042,Mango,Neelam,Neelam,30.1,True,0
+Mango__fruit_0043__subsample_01,Mango_fruit_0043,Mango,Neelam,Neelam,24.5,True,2
+Mango__fruit_0043__subsample_02,Mango_fruit_0043,Mango,Neelam,Neelam,25.0,True,2
+Mango__fruit_0044__subsample_01,Mango_fruit_0044,Mango,Neelam,Neelam,25.3,True,3
+Mango__fruit_0044__subsample_02,Mango_fruit_0044,Mango,Neelam,Neelam,26.7,True,3
+Mango__fruit_0045__subsample_01,Mango_fruit_0045,Mango,Neelam,Neelam,27.3,True,0
+Mango__fruit_0045__subsample_02,Mango_fruit_0045,Mango,Neelam,Neelam,24.8,True,0
+Mango__fruit_0046__subsample_01,Mango_fruit_0046,Mango,Neelam,Neelam,28.4,True,0
+Mango__fruit_0046__subsample_02,Mango_fruit_0046,Mango,Neelam,Neelam,29.5,True,0
+Mango__fruit_0047__subsample_01,Mango_fruit_0047,Mango,Neelam,Neelam,25.8,True,3
+Mango__fruit_0047__subsample_02,Mango_fruit_0047,Mango,Neelam,Neelam,25.1,True,3
+Mango__fruit_0048__subsample_01,Mango_fruit_0048,Mango,Neelam,Neelam,26.12,True,1
+Mango__fruit_0048__subsample_02,Mango_fruit_0048,Mango,Neelam,Neelam,26.3,True,1
+Mango__fruit_0049__subsample_01,Mango_fruit_0049,Mango,Neelam,Neelam,25.9,True,0
+Mango__fruit_0049__subsample_02,Mango_fruit_0049,Mango,Neelam,Neelam,26.88,True,0
+Mango__fruit_0050__subsample_01,Mango_fruit_0050,Mango,Neelam,Neelam,27.3,True,2
+Mango__fruit_0050__subsample_02,Mango_fruit_0050,Mango,Neelam,Neelam,27.9,True,2
+Mango__fruit_0051__subsample_01,Mango_fruit_0051,Mango,Totapuri,Totapuri,20.38,True,2
+Mango__fruit_0051__subsample_02,Mango_fruit_0051,Mango,Totapuri,Totapuri,19.93,True,2
+Mango__fruit_0052__subsample_01,Mango_fruit_0052,Mango,Totapuri,Totapuri-3,18.12,True,2
+Mango__fruit_0052__subsample_02,Mango_fruit_0052,Mango,Totapuri,Totapuri-3,17.95,True,2
+Mango__fruit_0053__subsample_01,Mango_fruit_0053,Mango,Totapuri,Totapuri,16.6,True,0
+Mango__fruit_0053__subsample_02,Mango_fruit_0053,Mango,Totapuri,Totapuri,15.9,True,0
+Mango__fruit_0053__subsample_03,Mango_fruit_0053,Mango,Totapuri,Totapuri,17.0,True,0

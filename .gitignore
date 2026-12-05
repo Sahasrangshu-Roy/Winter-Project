@@ -1,5 +1,5 @@
 # Python caches & test artifacts
-__pycache__/
+**/__pycache__/
 *.py[cod]
 .pytest_cache/
 .mypy_cache/
@@ -9,14 +9,21 @@ __pycache__/
 venv/
 env/
 
-# Runtime logs
-*.log
+# Runtime logs (keep .gitkeep, ignore actual .log files)
+**/logs/*.log
 
-# Raw read-only datasets
+# Raw read-only datasets (keep local, never upload raw bulk CSVs)
 organized_fruit_csvs/
 **/data/raw/*.csv
 
-# OS & editor files
+# Scratch files, checkpoints & temporary exports
+scratch/
+tmp/
+*.tmp
+*.bak
+.ipynb_checkpoints/
+
+# OS & editor junk
 .DS_Store
 Thumbs.db
 .vscode/
