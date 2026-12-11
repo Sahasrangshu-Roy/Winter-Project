@@ -1,10 +1,5 @@
-"""Deterministic 5-fold fruit-grouped CV split and non-spectral Brix baselines.
+#Deterministic 5-fold fruit-grouped CV split and non-spectral Brix baselines.
 
-Reads `data/processed/master_sample_table.csv` strictly read-only, builds a
-deterministic outer 5-fold split grouped by `fruit_group_id` and stratified on
-`variety_harmonised`, exposes `get_inner_group_cv` for Week 3, and evaluates
-out-of-fold fruit-type mean and harmonised-variety mean baselines.
-"""
 
 from __future__ import annotations
 
